@@ -1,31 +1,20 @@
-# syntax=docker/dockerfile:1.7
-FROM mcr.microsoft.com/playwright/python:v1.47.0-jammy
+# Playwright image = OS + browsers. Keep its version equal to `playwright` in uv.lock.
+FROM mcr.microsoft.com/playwright/python:v1.65.2-noble
 
-ENV PYTHONDONTWRITEBYTECODE=1 \
-    PYTHONUNBUFFERED=1 \
+COPY --from=ghcr.io/astral-sh/uv:0.13.10 /uv /uvx /bin/
+
+ENV PYTHONUNBUFFERED=1 \
     UV_LINK_MODE=copy \
-    UV_NO_CACHE=1 \
-    PIP_NO_CACHE_DIR=1
-
-# Install uv
-RUN pip install --no-cache-dir uv==0.5.11
+    APP_ENV=dev
 
 WORKDIR /app
 
-# Copy lock + project metadata first for better layer caching
-COPY pyproject.toml ./
-COPY uv.lock* ./
+# Install dependencies first (cached until pyproject.toml / uv.lock change)
+COPY pyproject.toml uv.lock .python-version ./
+RUN uv sync --locked --no-install-project
 
-RUN uv sync --frozen --no-install-project || uv sync --no-install-project
-
-# Copy source
+# Then the project itself
 COPY . .
+RUN uv sync --locked
 
-# Final install of the project itself
-RUN uv sync --all-groups
-
-# Create non-root user (Playwright base image already has pwuser)
-USER pwuser
-
-ENV APP_ENV=dev
 CMD ["uv", "run", "pytest", "-m", "smoke", "-n", "auto"]

@@ -1,21 +1,20 @@
-"""Base class for API service objects."""
+"""Base class for API service objects (one service per API resource)."""
 
 from __future__ import annotations
+
+from typing import Any
 
 from .client import AsyncApiClient
 
 
 class BaseService:
-    """Common functionality for all service objects."""
-
+    #: Path prefix of the resource, e.g. ``/v1/billers``
     base_path: str = ""
 
     def __init__(self, client: AsyncApiClient) -> None:
         self._client = client
 
-    def _url(self, path: str = "") -> str:
-        if not path:
-            return self.base_path
-        if path.startswith("/"):
-            return path
-        return f"{self.base_path.rstrip('/')}/{path.lstrip('/')}"
+    @staticmethod
+    def _drop_none(**params: Any) -> dict[str, Any]:
+        """Build query params / form data, skipping values that were not given."""
+        return {k: v for k, v in params.items() if v is not None}

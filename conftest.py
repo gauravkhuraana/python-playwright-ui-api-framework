@@ -1,27 +1,20 @@
-"""Root pytest configuration: settings, async client, fixtures, hooks.
+"""Shared pytest fixtures and hooks.
 
-Per-layer fixtures live in ``tests/api/conftest.py`` and ``tests/ui/conftest.py``.
+API fixtures (``api_client`` and one fixture per service) live here so any test
+folder can use them. Playwright fixtures (``page``, ``browser`` ...) come from
+pytest-playwright.
 """
 
 from __future__ import annotations
 
-import asyncio
-import json
 import os
-from collections.abc import AsyncIterator, Iterator
+from collections.abc import AsyncIterator
 from pathlib import Path
-from typing import Any
 
 import pytest
 
-from src.framework.api import (
-    ApiKeyAuth,
-    AsyncApiClient,
-    AuthStrategy,
-    BasicAuth,
-    OAuth2ClientCredentialsAuth,
-)
-from src.framework.api.services import (
+from framework.api import ApiKeyAuth, AsyncApiClient, AuthStrategy, OAuth2ClientCredentialsAuth
+from framework.api.services import (
     AuthService,
     BillersService,
     BillsService,
@@ -31,21 +24,10 @@ from src.framework.api.services import (
     PaymentsService,
     UsersService,
 )
-from src.framework.config import Settings, get_settings
-from src.framework.logging import get_logger
-from src.framework.secrets import get_secret_provider
+from framework.config import Settings, get_settings
+from framework.secrets import get_secret
 
-log = get_logger(__name__)
-
-
-# ---------- session-wide ----------------------------------------------------
-
-@pytest.fixture(scope="session")
-def event_loop() -> Iterator[asyncio.AbstractEventLoop]:
-    """Single session-wide loop so async fixtures share state cleanly."""
-    loop = asyncio.new_event_loop()
-    yield loop
-    loop.close()
+# ---------- settings ---------------------------------------------------------
 
 
 @pytest.fixture(scope="session")
@@ -53,58 +35,31 @@ def settings() -> Settings:
     return get_settings()
 
 
-@pytest.fixture(scope="session", autouse=True)
-def _write_allure_environment(settings: Settings) -> None:
-    """Drop an environment.properties so Allure shows context per run."""
-    out_dir = Path("reports/allure-results")
-    out_dir.mkdir(parents=True, exist_ok=True)
-    props = {
-        "app_env": settings.app_env,
-        "api_base_url": str(settings.api_base_url),
-        "ui_base_url": str(settings.ui_base_url),
-        "browser": os.getenv("PLAYWRIGHT_BROWSER", "chromium"),
-        "ci": os.getenv("CI", "false"),
-    }
-    (out_dir / "environment.properties").write_text(
-        "\n".join(f"{k}={v}" for k, v in props.items()), encoding="utf-8"
-    )
-
-
-# ---------- auth strategies -------------------------------------------------
-
-@pytest.fixture(scope="session")
-def auth_strategy(settings: Settings) -> AuthStrategy:
-    """Default to API key auth for the demo API. Override per-test if needed."""
-    secrets = get_secret_provider()
-    api_key = secrets.get("api-key", default=settings.api_key) or settings.api_key
-    return ApiKeyAuth(api_key=api_key)
+# ---------- API client ---------------------------------------------------------
 
 
 @pytest.fixture
-def basic_auth(settings: Settings) -> BasicAuth:
-    return BasicAuth(username=settings.basic_auth_username, password=settings.basic_auth_password)
+def auth(settings: Settings) -> AuthStrategy:
+    """Auth used by ``api_client``. Override this fixture in a test module to switch."""
+    return ApiKeyAuth(api_key=get_secret("api-key", default=settings.api_key))
 
 
 @pytest.fixture
 def oauth2_auth(settings: Settings) -> OAuth2ClientCredentialsAuth:
     return OAuth2ClientCredentialsAuth(
         client_id=settings.oauth_client_id,
-        client_secret=settings.oauth_client_secret,
+        client_secret=get_secret("oauth-client-secret", default=settings.oauth_client_secret),
     )
 
 
-# ---------- async API client -----------------------------------------------
-
 @pytest.fixture
-async def api_client(auth_strategy: AuthStrategy) -> AsyncIterator[AsyncApiClient]:
-    client = AsyncApiClient(auth=auth_strategy)
-    try:
+async def api_client(auth: AuthStrategy) -> AsyncIterator[AsyncApiClient]:
+    async with AsyncApiClient(auth=auth) as client:
         yield client
-    finally:
-        await client.aclose()
 
 
-# ---------- service objects -------------------------------------------------
+# ---------- one fixture per service ----------------------------------------------
+
 
 @pytest.fixture
 def health_service(api_client: AsyncApiClient) -> HealthService:
@@ -146,33 +101,26 @@ def files_service(api_client: AsyncApiClient) -> FilesService:
     return FilesService(api_client)
 
 
-# ---------- pytest hooks ----------------------------------------------------
+# ---------- hooks ----------------------------------------------------------------
 
-def pytest_collection_modifyitems(config: pytest.Config, items: list[pytest.Item]) -> None:
-    """Auto-tag tests by directory if author forgot a marker."""
+
+def pytest_collection_modifyitems(items: list[pytest.Item]) -> None:
+    """Tag tests by folder, so ``-m api`` / ``-m ui`` / ``-m e2e`` always work."""
     for item in items:
-        rel = str(item.path).replace(os.sep, "/")
-        if "/tests/api/" in rel:
-            item.add_marker(pytest.mark.api)
-        if "/tests/ui/" in rel:
-            item.add_marker(pytest.mark.ui)
-        if "/tests/e2e/" in rel:
-            item.add_marker(pytest.mark.e2e)
+        folder = Path(item.path).parent.name
+        if folder in ("api", "ui", "e2e"):
+            item.add_marker(folder)
 
 
-@pytest.hookimpl(hookwrapper=True)
-def pytest_runtest_makereport(item: pytest.Item, call: pytest.CallInfo[None]) -> Any:
-    """Attach extra context to Allure on failure."""
-    outcome = yield
-    rep = outcome.get_result()
-    if rep.when == "call" and rep.failed:
-        try:  # pragma: no cover
-            import allure
-
-            allure.attach(
-                json.dumps({"nodeid": item.nodeid, "longrepr": str(rep.longrepr)[:4000]}, indent=2),
-                name="failure-context",
-                attachment_type=allure.attachment_type.JSON,
-            )
-        except Exception:
-            pass
+def pytest_sessionstart(session: pytest.Session) -> None:
+    """Show the environment on the Allure report's overview page."""
+    settings = get_settings()
+    results_dir = Path("reports/allure-results")
+    results_dir.mkdir(parents=True, exist_ok=True)
+    (results_dir / "environment.properties").write_text(
+        f"app_env={settings.app_env}\n"
+        f"api_base_url={settings.api_base_url}\n"
+        f"ui_base_url={settings.ui_base_url}\n"
+        f"ci={os.getenv('CI', 'false')}\n",
+        encoding="utf-8",
+    )

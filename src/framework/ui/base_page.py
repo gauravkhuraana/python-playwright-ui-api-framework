@@ -1,64 +1,42 @@
-"""Common Page Object base class.
+"""Base class for page objects.
 
-All page objects inherit from this. It bundles a Playwright :class:`Page`
-plus framework helpers: navigation, safe interactions, wait utilities, and
-artifact attachment for failures.
+Playwright already auto-waits on every action and pytest-playwright already saves
+screenshots, videos and traces for failed tests, so this class stays small:
+it only knows the page URL and applies the timeouts from settings.
 """
 
 from __future__ import annotations
 
-from typing import TYPE_CHECKING
+import logging
+from typing import Self
+
+from playwright.sync_api import Page
 
 from ..config import Settings, get_settings
-from ..logging import get_logger
 
-if TYPE_CHECKING:
-    from playwright.sync_api import Locator, Page
-
-log = get_logger(__name__)
+log = logging.getLogger(__name__)
 
 
 class BasePage:
-    """Shared behaviour for all page objects (sync API)."""
-
-    #: Optional path appended to ``settings.ui_base_url`` by :meth:`open`.
+    #: Path added to :attr:`base_url`, e.g. ``"login"`` or ``"#/scenarios"``.
     path: str = ""
 
     def __init__(self, page: Page, settings: Settings | None = None) -> None:
         self.page = page
         self.settings = settings or get_settings()
-        self.page.set_default_timeout(self.settings.ui_default_timeout_ms)
-        self.page.set_default_navigation_timeout(self.settings.ui_navigation_timeout_ms)
+        page.set_default_timeout(self.settings.ui_default_timeout_ms)
+        page.set_default_navigation_timeout(self.settings.ui_navigation_timeout_ms)
 
-    # ---------- navigation ----------
-    def open(self, *, base_url: str | None = None) -> BasePage:
-        url = (base_url or str(self.settings.ui_base_url)).rstrip("/") + (
-            f"/{self.path.lstrip('/')}" if self.path else ""
-        )
-        log.info("ui.navigate", url=url, page=self.__class__.__name__)
-        self.page.goto(url, wait_until="domcontentloaded")
+    @property
+    def base_url(self) -> str:
+        """Override in a page object that lives on a different site."""
+        return self.settings.ui_base_url
+
+    @property
+    def url(self) -> str:
+        return self.base_url + self.path
+
+    def open(self) -> Self:
+        log.info("Opening %s", self.url)
+        self.page.goto(self.url)
         return self
-
-    # ---------- interactions ----------
-    def safe_click(self, locator: Locator, *, timeout: int | None = None) -> None:
-        locator.wait_for(state="visible", timeout=timeout)
-        locator.click(timeout=timeout)
-
-    def safe_fill(self, locator: Locator, value: str, *, timeout: int | None = None) -> None:
-        locator.wait_for(state="visible", timeout=timeout)
-        locator.fill(value, timeout=timeout)
-
-    def text_of(self, locator: Locator) -> str:
-        locator.wait_for(state="visible")
-        return (locator.text_content() or "").strip()
-
-    # ---------- artifacts ----------
-    def screenshot(self, name: str = "screenshot") -> bytes:
-        data = self.page.screenshot(full_page=True)
-        try:  # pragma: no cover
-            import allure
-
-            allure.attach(data, name=name, attachment_type=allure.attachment_type.PNG)
-        except Exception:
-            pass
-        return data

@@ -1,31 +1,29 @@
-"""Authentication strategies matching the OpenAPI security schemes.
+"""Auth strategies. Each one adds credentials to an outgoing request.
 
-The Bill Payment API supports six schemes; we implement the four most useful
-for automation: API key (header), Bearer JWT, Basic, and OAuth2
-client_credentials with token caching.
+Pick one and pass it to ``AsyncApiClient(auth=...)``:
+
+* :class:`ApiKeyAuth`  -> ``X-API-Key`` header
+* :class:`BearerAuth`  -> ``Authorization: Bearer <token>``
+* :class:`BasicAuth`   -> ``Authorization: Basic <base64>``
+* :class:`OAuth2ClientCredentialsAuth` -> fetches a token once, reuses it until it expires
 """
 
 from __future__ import annotations
 
 import base64
 import time
-from abc import ABC, abstractmethod
-from dataclasses import dataclass, field
-from typing import TYPE_CHECKING
+from dataclasses import dataclass
+from typing import Protocol
 
-if TYPE_CHECKING:
-    import httpx
+import httpx
 
 
-class AuthStrategy(ABC):
-    """Strategy interface: mutates outgoing :class:`httpx.Request` headers."""
-
-    @abstractmethod
+class AuthStrategy(Protocol):
     async def apply(self, request: httpx.Request, client: httpx.AsyncClient) -> None: ...
 
 
 @dataclass
-class ApiKeyAuth(AuthStrategy):
+class ApiKeyAuth:
     api_key: str
     header_name: str = "X-API-Key"
 
@@ -34,7 +32,7 @@ class ApiKeyAuth(AuthStrategy):
 
 
 @dataclass
-class BearerAuth(AuthStrategy):
+class BearerAuth:
     token: str
 
     async def apply(self, request: httpx.Request, client: httpx.AsyncClient) -> None:
@@ -42,7 +40,7 @@ class BearerAuth(AuthStrategy):
 
 
 @dataclass
-class BasicAuth(AuthStrategy):
+class BasicAuth:
     username: str
     password: str
 
@@ -52,35 +50,29 @@ class BasicAuth(AuthStrategy):
 
 
 @dataclass
-class OAuth2ClientCredentialsAuth(AuthStrategy):
-    """OAuth2 client_credentials with in-memory token caching.
-
-    Refreshes 30 seconds before expiry to avoid edge-case races.
-    """
-
+class OAuth2ClientCredentialsAuth:
     client_id: str
     client_secret: str
     token_url: str = "/oauth/token"
-    scope: str | None = None
-    _access_token: str | None = field(default=None, init=False, repr=False)
-    _expires_at: float = field(default=0.0, init=False, repr=False)
+    access_token: str | None = None
+    expires_at: float = 0.0
 
     async def apply(self, request: httpx.Request, client: httpx.AsyncClient) -> None:
-        if not self._access_token or time.time() >= self._expires_at - 30:
+        # Refresh 30s early so a token never expires mid-request.
+        if not self.access_token or time.time() > self.expires_at - 30:
             await self._fetch_token(client)
-        request.headers["Authorization"] = f"Bearer {self._access_token}"
+        request.headers["Authorization"] = f"Bearer {self.access_token}"
 
     async def _fetch_token(self, client: httpx.AsyncClient) -> None:
-        data = {
-            "grant_type": "client_credentials",
-            "client_id": self.client_id,
-            "client_secret": self.client_secret,
-        }
-        if self.scope:
-            data["scope"] = self.scope
-        # Use a bare request so the configured auth strategy is not re-applied.
-        resp = await client.post(self.token_url, data=data, auth=None)
+        resp = await client.post(
+            self.token_url,
+            data={
+                "grant_type": "client_credentials",
+                "client_id": self.client_id,
+                "client_secret": self.client_secret,
+            },
+        )
         resp.raise_for_status()
         payload = resp.json()
-        self._access_token = payload["access_token"]
-        self._expires_at = time.time() + float(payload.get("expires_in", 3600))
+        self.access_token = payload["access_token"]
+        self.expires_at = time.time() + float(payload.get("expires_in", 3600))

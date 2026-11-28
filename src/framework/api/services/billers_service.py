@@ -1,4 +1,4 @@
-"""Billers service (``/v1/billers``)."""
+"""Billers (``/v1/billers``)."""
 
 from __future__ import annotations
 
@@ -18,19 +18,9 @@ class BillersService(BaseService):
         page: int = 1,
         limit: int = 10,
         category: str | None = None,
-        is_active: bool | None = None,
         search: str | None = None,
-        fetch_bill_supported: bool | None = None,
     ) -> httpx.Response:
-        params: dict[str, Any] = {"page": page, "limit": limit}
-        if category is not None:
-            params["category"] = category
-        if is_active is not None:
-            params["is_active"] = str(is_active).lower()
-        if search is not None:
-            params["search"] = search
-        if fetch_bill_supported is not None:
-            params["fetch_bill_supported"] = str(fetch_bill_supported).lower()
+        params = self._drop_none(page=page, limit=limit, category=category, search=search)
         return await self._client.get(self.base_path, params=params)
 
     async def categories(self) -> httpx.Response:
