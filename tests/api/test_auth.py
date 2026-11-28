@@ -1,22 +1,21 @@
-"""Auth-flow tests: API key, OAuth2 client_credentials, /v1/auth/me."""
+"""Auth: OAuth2 token endpoint, API key, Basic auth, OAuth2 token caching."""
 
 from __future__ import annotations
 
 import pytest
 
-from src.framework.api import AsyncApiClient, OAuth2ClientCredentialsAuth
-from src.framework.api.services import AuthService
-from src.framework.config import Settings
+from framework.api import AsyncApiClient, BasicAuth, OAuth2ClientCredentialsAuth
+from framework.api.services import AuthService
+from framework.config import Settings
 
 
 @pytest.mark.smoke
-@pytest.mark.api
-async def test_oauth_client_credentials_returns_token(auth_service: AuthService) -> None:
+async def test_get_oauth_token(auth_service: AuthService, settings: Settings) -> None:
     resp = await auth_service.get_token(
-        grant_type="client_credentials",
-        client_id="demo-client",
-        client_secret="demo-secret-789",
+        client_id=settings.oauth_client_id,
+        client_secret=settings.oauth_client_secret,
     )
+
     assert resp.status_code == 200
     body = resp.json()
     assert body["access_token"]
@@ -24,34 +23,38 @@ async def test_oauth_client_credentials_returns_token(auth_service: AuthService)
     assert body["expires_in"] > 0
 
 
-@pytest.mark.api
-async def test_oauth_client_credentials_invalid_secret(auth_service: AuthService) -> None:
+async def test_oauth_token_with_wrong_secret_is_rejected(
+    auth_service: AuthService, settings: Settings
+) -> None:
     resp = await auth_service.get_token(
-        grant_type="client_credentials",
-        client_id="demo-client",
-        client_secret="wrong",
+        client_id=settings.oauth_client_id, client_secret="wrong-secret"
     )
+
     assert resp.status_code == 401
 
 
-@pytest.mark.api
-async def test_auth_me_with_api_key(auth_service: AuthService) -> None:
+async def test_me_with_api_key(auth_service: AuthService) -> None:
     resp = await auth_service.me()
+
     assert resp.status_code == 200
-    assert resp.json()["success"] is True
+    assert resp.json()["data"]["authMethod"] == "api_key"
 
 
-@pytest.mark.api
-async def test_oauth2_strategy_caches_token(settings: Settings) -> None:
-    """Verify our auth strategy fetches a token then reuses it across calls."""
-    auth = OAuth2ClientCredentialsAuth(
-        client_id=settings.oauth_client_id,
-        client_secret=settings.oauth_client_secret,
-    )
+async def test_me_with_basic_auth(settings: Settings) -> None:
+    auth = BasicAuth(settings.basic_auth_username, settings.basic_auth_password)
     async with AsyncApiClient(auth=auth) as client:
+        resp = await client.get("/v1/auth/me")
+
+    assert resp.status_code == 200
+    assert resp.json()["data"]["authMethod"] == "basic"
+
+
+async def test_oauth2_token_is_reused(oauth2_auth: OAuth2ClientCredentialsAuth) -> None:
+    async with AsyncApiClient(auth=oauth2_auth) as client:
         first = await client.get("/v1/auth/me")
-        assert first.status_code == 200
-        token_after_first = auth._access_token
+        token = oauth2_auth.access_token
         second = await client.get("/v1/auth/me")
-        assert second.status_code == 200
-        assert auth._access_token == token_after_first  # reused
+
+    assert first.status_code == second.status_code == 200
+    assert token is not None
+    assert oauth2_auth.access_token == token, "token should be cached, not fetched again"

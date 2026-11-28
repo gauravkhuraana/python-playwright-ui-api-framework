@@ -1,10 +1,9 @@
-"""Files service (``/v1/files``) — multipart uploads."""
+"""Files (``/v1/files``): multipart uploads."""
 
 from __future__ import annotations
 
-from collections.abc import Iterable
+from collections.abc import Sequence
 from pathlib import Path
-from typing import Any
 
 import httpx
 
@@ -22,11 +21,7 @@ class FilesService(BaseService):
         mime_type: str | None = None,
         user_id: str | None = None,
     ) -> httpx.Response:
-        params: dict[str, Any] = {"page": page, "limit": limit}
-        if mime_type:
-            params["mime_type"] = mime_type
-        if user_id:
-            params["user_id"] = user_id
+        params = self._drop_none(page=page, limit=limit, mime_type=mime_type, user_id=user_id)
         return await self._client.get(self.base_path, params=params)
 
     async def upload(
@@ -37,21 +32,14 @@ class FilesService(BaseService):
         category: str | None = None,
     ) -> httpx.Response:
         path = Path(file_path)
-        files = {"file": (path.name, path.read_bytes())}
-        data: dict[str, Any] = {}
-        if description:
-            data["description"] = description
-        if category:
-            data["category"] = category
         return await self._client.post(
-            f"{self.base_path}/upload", files=files, data=data or None
+            f"{self.base_path}/upload",
+            files={"file": (path.name, path.read_bytes())},
+            data=self._drop_none(description=description, category=category),
         )
 
-    async def upload_multiple(self, file_paths: Iterable[str | Path]) -> httpx.Response:
-        files = []
-        for fp in file_paths:
-            p = Path(fp)
-            files.append(("files", (p.name, p.read_bytes())))
+    async def upload_multiple(self, file_paths: Sequence[str | Path]) -> httpx.Response:
+        files = [("files", (Path(p).name, Path(p).read_bytes())) for p in file_paths]
         return await self._client.post(f"{self.base_path}/upload-multiple", files=files)
 
     async def get(self, file_id: str) -> httpx.Response:

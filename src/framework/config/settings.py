@@ -1,11 +1,11 @@
-"""Typed configuration loaded from ``config/<env>.yaml`` plus ``.env`` overrides.
+"""Typed settings for the framework.
 
-Resolution order (highest precedence wins):
+Where a value comes from (first match wins):
 
-1. Process environment variables (e.g. ``API_BASE_URL``).
-2. ``.env`` file at the project root.
-3. ``config/<APP_ENV>.yaml``.
-4. Built-in defaults defined on the ``Settings`` model.
+1. Environment variables, e.g. ``API_BASE_URL=... pytest``
+2. ``.env`` file in the project root
+3. ``config/<APP_ENV>.yaml``  (APP_ENV defaults to ``dev``)
+4. The defaults written below
 """
 
 from __future__ import annotations
@@ -13,70 +13,47 @@ from __future__ import annotations
 import os
 from functools import lru_cache
 from pathlib import Path
-from typing import Any, Literal
+from typing import Literal
 
-import yaml
-from pydantic import Field, HttpUrl
-from pydantic_settings import BaseSettings, SettingsConfigDict
+from dotenv import load_dotenv
+from pydantic import BaseModel
+from pydantic_settings import (
+    BaseSettings,
+    PydanticBaseSettingsSource,
+    SettingsConfigDict,
+    YamlConfigSettingsSource,
+)
 
 PROJECT_ROOT = Path(__file__).resolve().parents[3]
 CONFIG_DIR = PROJECT_ROOT / "config"
 
-EnvName = Literal["dev", "stage", "prod"]
 
-
-class RetryPolicy(BaseSettings):
-    """Retry behaviour applied to API requests."""
+class RetryPolicy(BaseModel):
+    """Retry behaviour for API calls (network errors and the status codes below)."""
 
     max_attempts: int = 3
     backoff_factor: float = 0.5
-    retry_on_status: list[int] = Field(default_factory=lambda: [500, 502, 503, 504])
-
-
-class BrowserOptions(BaseSettings):
-    """Playwright browser configuration."""
-
-    headless: bool = True
-    channel: str | None = None  # e.g. "chrome", "msedge"
-    slow_mo_ms: int = 0
-    viewport_width: int = 1280
-    viewport_height: int = 800
+    retry_on_status: list[int] = [500, 502, 503, 504]
 
 
 class Settings(BaseSettings):
-    """Top-level framework settings.
+    model_config = SettingsConfigDict(env_nested_delimiter="__", extra="ignore")
 
-    Field names are uppercased automatically when read from environment
-    variables, so ``API_BASE_URL`` overrides ``api_base_url``.
-    """
-
-    model_config = SettingsConfigDict(
-        env_file=PROJECT_ROOT / ".env",
-        env_file_encoding="utf-8",
-        case_sensitive=False,
-        extra="ignore",
-    )
-
-    app_env: EnvName = "dev"
+    app_env: Literal["dev", "stage", "prod"] = "dev"
 
     # URLs
-    api_base_url: HttpUrl = Field(
-        default=HttpUrl("https://billpay-api.gauravkhurana-practice-api.workers.dev")
-    )
-    ui_base_url: HttpUrl = Field(default=HttpUrl("https://gauravkhurana.com/test-automation-play/"))
-    e2e_base_url: HttpUrl = Field(
-        default=HttpUrl("https://gauravkhurana.com/practise-api/ui/index.html")
-    )
+    api_base_url: str = "https://billpay-api.gauravkhurana-practice-api.workers.dev"
+    ui_base_url: str = "https://gauravkhurana.com/test-automation-play/"
+    e2e_base_url: str = "https://gauravkhurana.com/practise-api/ui/index.html"
 
-    # Timeouts (seconds for API, milliseconds for UI to match Playwright)
+    # Timeouts: seconds for the API, milliseconds for Playwright
     api_timeout_s: float = 30.0
     ui_default_timeout_ms: int = 15_000
     ui_navigation_timeout_ms: int = 30_000
 
-    retry: RetryPolicy = Field(default_factory=RetryPolicy)
-    browser: BrowserOptions = Field(default_factory=BrowserOptions)
+    retry: RetryPolicy = RetryPolicy()
 
-    # Secrets
+    # Secrets: demo values for the public practice API. Override via env/.env or Key Vault.
     use_keyvault: bool = False
     keyvault_name: str | None = None
     api_key: str = "demo-api-key-123"
@@ -85,24 +62,23 @@ class Settings(BaseSettings):
     basic_auth_username: str = "demo"
     basic_auth_password: str = "password123"
 
-
-def _load_yaml_for_env(env: EnvName) -> dict[str, Any]:
-    path = CONFIG_DIR / f"{env}.yaml"
-    if not path.exists():
-        return {}
-    with path.open("r", encoding="utf-8") as fh:
-        data = yaml.safe_load(fh) or {}
-    if not isinstance(data, dict):
-        raise ValueError(f"{path} must contain a mapping at the top level")
-    return data
+    @classmethod
+    def settings_customise_sources(
+        cls,
+        settings_cls: type[BaseSettings],
+        init_settings: PydanticBaseSettingsSource,
+        env_settings: PydanticBaseSettingsSource,
+        dotenv_settings: PydanticBaseSettingsSource,
+        file_secret_settings: PydanticBaseSettingsSource,
+    ) -> tuple[PydanticBaseSettingsSource, ...]:
+        yaml_file = CONFIG_DIR / f"{os.getenv('APP_ENV', 'dev')}.yaml"
+        yaml_settings = YamlConfigSettingsSource(settings_cls, yaml_file=yaml_file)
+        # Order = precedence. .env is already loaded into the environment by get_settings().
+        return init_settings, env_settings, yaml_settings
 
 
 @lru_cache(maxsize=1)
 def get_settings() -> Settings:
-    """Build and cache the active :class:`Settings` instance."""
-    env = os.getenv("APP_ENV", "dev").lower()
-    if env not in ("dev", "stage", "prod"):
-        raise ValueError(f"Unsupported APP_ENV={env!r}; expected dev|stage|prod")
-    yaml_overrides = _load_yaml_for_env(env)  # type: ignore[arg-type]
-    yaml_overrides.setdefault("app_env", env)
-    return Settings(**yaml_overrides)
+    """Load settings once per test session."""
+    load_dotenv(PROJECT_ROOT / ".env")  # never overrides real environment variables
+    return Settings()

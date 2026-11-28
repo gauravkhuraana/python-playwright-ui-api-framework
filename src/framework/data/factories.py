@@ -1,4 +1,4 @@
-"""Faker-powered factories that build valid request payloads."""
+"""Faker-based builders for valid request bodies. Pass keyword overrides to change any field."""
 
 from __future__ import annotations
 

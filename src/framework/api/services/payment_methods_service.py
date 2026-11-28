@@ -1,4 +1,4 @@
-"""Payment Methods service (``/v1/payment-methods``)."""
+"""Payment methods (``/v1/payment-methods``)."""
 
 from __future__ import annotations
 
@@ -13,8 +13,7 @@ class PaymentMethodsService(BaseService):
     base_path = "/v1/payment-methods"
 
     async def list(self, **filters: Any) -> httpx.Response:
-        params = {k: v for k, v in filters.items() if v is not None}
-        return await self._client.get(self.base_path, params=params)
+        return await self._client.get(self.base_path, params=self._drop_none(**filters))
 
     async def types(self) -> httpx.Response:
         return await self._client.get(f"{self.base_path}/types")
