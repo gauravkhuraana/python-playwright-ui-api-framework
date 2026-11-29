@@ -1,0 +1,3 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers
+
+{"name":"biller-e4hvov","displayName":"Kibe, Mohan and Mody","category":"gas","description":"Ratione officia labore hic eos facilis nihil.","minAmount":10,"maxAmount":50000,"fetchBillSupported":true,"partialPaymentAllowed":false,"supportedPaymentModes":["upi","credit_card","debit_card"],"isActive":true}

@@ -1,0 +1,3 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+{"email":"charita.chaudry.u-mi1t@example.com","phone":"+910595594384","firstName":"Charita","lastName":"Chaudry","kycStatus":"pending","address":{"line1":"04\nMand Circle","city":"Thoothukudi","state":"Arunachal Pradesh","postalCode":"336876","country":"IN"}}

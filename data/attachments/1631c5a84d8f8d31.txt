@@ -1,0 +1,3 @@
+Status: 201
+
+{"success":true,"data":{"id":"biller-908e465f","name":"biller-e4hvov","displayName":"Kibe, Mohan and Mody","category":"gas","logoUrl":null,"description":"Ratione officia labore hic eos facilis nihil.","supportedPaymentModes":["upi","credit_card","debit_card"],"fetchBillSupported":true,"partialPaymentAllowed":false,"minAmount":10,"maxAmount":50000,"customerIdLabel":"Customer ID","customerIdPattern":null,"isActive":true,"createdAt":"2026-11-29T09:43:48.109Z","updatedAt":"2026-11-29T09:43:48.109Z"},"meta":{"requestId":"e252f87d-fac3-4c61-ac5d-50b0a8d1654a","timestamp":"2026-11-29T09:43:48.484Z","version":"v1"}}
