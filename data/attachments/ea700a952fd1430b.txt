@@ -1,3 +1,0 @@
-Status: 200
-
-{"success":true,"data":{"id":"user-c10f6ade","email":"charita.chaudry.u-mi1t@example.com","phone":"+910595594384","firstName":"Charita","lastName":"Chaudry","kycStatus":"pending","address":{"line1":"04\nMand Circle","line2":null,"city":"Thoothukudi","state":"Arunachal Pradesh","postalCode":"336876","country":"IN"},"createdAt":"2026-11-29T09:43:48.723Z","updatedAt":"2026-11-29T09:43:48.723Z"},"meta":{"requestId":"39300ca5-d2a7-438e-952a-076b402d0375","timestamp":"2026-11-29T09:43:49.661Z","version":"v1"}}

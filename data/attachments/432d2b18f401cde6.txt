@@ -1,0 +1,3 @@
+Status: 201
+
+{"success":true,"data":{"id":"user-0de83a1b","email":"avi.date.u-dabl@example.com","phone":"+912043602836","firstName":"Avi","lastName":"Date","kycStatus":"pending","address":{"line1":"80/55, Tiwari Road","line2":null,"city":"Nanded","state":"Chhattisgarh","postalCode":"195416","country":"IN"},"createdAt":"2026-11-30T10:53:44.149Z","updatedAt":"2026-11-30T10:53:44.149Z"},"meta":{"requestId":"c526e3bd-3b42-473f-9066-d92d1f39bb03","timestamp":"2026-11-30T10:53:44.631Z","version":"v1"}}

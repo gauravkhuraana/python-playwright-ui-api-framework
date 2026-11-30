@@ -1,3 +1,0 @@
-POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
-
-{"email":"gautam.luthra.u-yo2p@example.com","phone":"+918376887973","firstName":"Gautam","lastName":"Luthra","kycStatus":"pending","address":{"line1":"H.No. 15, Chakrabarti Marg","city":"Srinagar","state":"Tamil Nadu","postalCode":"528487","country":"IN"}}

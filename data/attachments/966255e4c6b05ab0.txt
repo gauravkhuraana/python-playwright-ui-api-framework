@@ -1,3 +1,0 @@
-Status: 201
-
-{"success":true,"data":{"id":"user-a376b42f","email":"gautam.luthra.u-yo2p@example.com","phone":"+918376887973","firstName":"Gautam","lastName":"Luthra","kycStatus":"pending","address":{"line1":"H.No. 15, Chakrabarti Marg","line2":null,"city":"Srinagar","state":"Tamil Nadu","postalCode":"528487","country":"IN"},"createdAt":"2026-11-29T09:43:49.112Z","updatedAt":"2026-11-29T09:43:49.112Z"},"meta":{"requestId":"767fcc61-1c58-422f-8866-744785fe0d3b","timestamp":"2026-11-29T09:43:49.482Z","version":"v1"}}
