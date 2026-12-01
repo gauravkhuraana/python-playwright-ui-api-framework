@@ -1,3 +1,0 @@
-POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
-
-{"email":"avi.date.u-dabl@example.com","phone":"+912043602836","firstName":"Avi","lastName":"Date","kycStatus":"pending","address":{"line1":"80/55, Tiwari Road","city":"Nanded","state":"Chhattisgarh","postalCode":"195416","country":"IN"}}

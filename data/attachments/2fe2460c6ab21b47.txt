@@ -1,3 +1,0 @@
-Status: 200
-
-{"success":true,"data":{"id":"user-e4b253e0","email":"panini.yadav.u-9bgs@example.com","phone":"+918321224760","firstName":"Panini","lastName":"Yadav","kycStatus":"pending","address":{"line1":"92/348, Sundaram Path","line2":null,"city":"Ahmedabad","state":"Jharkhand","postalCode":"427741","country":"IN"},"createdAt":"2026-11-30T10:53:43.640Z","updatedAt":"2026-11-30T10:53:43.640Z"},"meta":{"requestId":"3b5c8e9c-c862-4f08-87b7-9d6eb4c7d0f4","timestamp":"2026-11-30T10:53:44.846Z","version":"v1"}}

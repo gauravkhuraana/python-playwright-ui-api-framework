@@ -1,3 +1,0 @@
-Status: 201
-
-{"success":true,"data":{"id":"biller-dfe437c1","name":"biller-dv1hn3","displayName":"Dugal Inc","category":"telecom","logoUrl":null,"description":"Deleniti aspernatur dolore eaque suscipit.","supportedPaymentModes":["upi","credit_card","debit_card"],"fetchBillSupported":true,"partialPaymentAllowed":false,"minAmount":10,"maxAmount":50000,"customerIdLabel":"Customer ID","customerIdPattern":null,"isActive":true,"createdAt":"2026-11-30T10:53:42.920Z","updatedAt":"2026-11-30T10:53:42.920Z"},"meta":{"requestId":"5d27c692-5fa6-46b2-8c47-9a2b6d2df0f5","timestamp":"2026-11-30T10:53:43.405Z","version":"v1"}}

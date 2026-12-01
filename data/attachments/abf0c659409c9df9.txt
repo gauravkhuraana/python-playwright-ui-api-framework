@@ -1,0 +1,3 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+{"email":"gavin.bhakta.u-fnro@example.com","phone":"+910875569360","firstName":"Gavin","lastName":"Bhakta","kycStatus":"pending","address":{"line1":"660\nBasak Zila","city":"Panvel","state":"Jharkhand","postalCode":"061881","country":"IN"}}

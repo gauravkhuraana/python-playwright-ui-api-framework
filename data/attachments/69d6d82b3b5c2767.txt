@@ -1,0 +1,3 @@
+Status: 201
+
+{"success":true,"data":{"id":"user-d33d6890","email":"gavin.bhakta.u-fnro@example.com","phone":"+910875569360","firstName":"Gavin","lastName":"Bhakta","kycStatus":"pending","address":{"line1":"660\nBasak Zila","line2":null,"city":"Panvel","state":"Jharkhand","postalCode":"061881","country":"IN"},"createdAt":"2026-12-01T18:26:20.806Z","updatedAt":"2026-12-01T18:26:20.806Z"},"meta":{"requestId":"0abe9fdb-58ed-4f7a-9880-e59b4719464b","timestamp":"2026-12-01T18:26:21.162Z","version":"v1"}}

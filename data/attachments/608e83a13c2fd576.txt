@@ -1,3 +1,0 @@
-POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
-
-{"email":"panini.yadav.u-9bgs@example.com","phone":"+918321224760","firstName":"Panini","lastName":"Yadav","kycStatus":"pending","address":{"line1":"92/348, Sundaram Path","city":"Ahmedabad","state":"Jharkhand","postalCode":"427741","country":"IN"}}
