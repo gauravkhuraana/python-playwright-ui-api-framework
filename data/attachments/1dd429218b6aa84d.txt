@@ -1,3 +1,0 @@
-POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers
-
-{"name":"biller-td606b","displayName":"Barad-Sen","category":"telecom","description":"Ducimus ipsam veniam mollitia ab eum ullam.","minAmount":10,"maxAmount":50000,"fetchBillSupported":true,"partialPaymentAllowed":false,"supportedPaymentModes":["upi","credit_card","debit_card"],"isActive":true}

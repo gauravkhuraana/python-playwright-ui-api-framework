@@ -1,0 +1,3 @@
+Status: 201
+
+{"success":true,"data":{"id":"user-1dbfdbaa","email":"tristan.sura.u-tbjb@example.com","phone":"+913628496906","firstName":"Tristan","lastName":"Sura","kycStatus":"pending","address":{"line1":"H.No. 178\nNarula Street","line2":null,"city":"Jammu","state":"Madhya Pradesh","postalCode":"855155","country":"IN"},"createdAt":"2026-12-02T23:41:29.418Z","updatedAt":"2026-12-02T23:41:29.418Z"},"meta":{"requestId":"2db0b877-76d8-40a1-ae83-d3c0ba437d1e","timestamp":"2026-12-02T23:41:29.964Z","version":"v1"}}

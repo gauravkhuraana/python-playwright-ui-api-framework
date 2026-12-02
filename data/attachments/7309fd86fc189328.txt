@@ -1,3 +1,0 @@
-Status: 200
-
-{"success":true,"data":{"id":"user-aa6e7499","email":"warhi.deep.u-dseh@example.com","phone":"+911180288177","firstName":"Warhi","lastName":"Deep","kycStatus":"pending","address":{"line1":"H.No. 98\nSwaminathan Marg","line2":null,"city":"Ghaziabad","state":"Andhra Pradesh","postalCode":"401254","country":"IN"},"createdAt":"2026-12-01T18:26:20.447Z","updatedAt":"2026-12-01T18:26:20.447Z"},"meta":{"requestId":"060b7470-f253-43c9-99a9-13980d5fae7a","timestamp":"2026-12-01T18:26:21.399Z","version":"v1"}}

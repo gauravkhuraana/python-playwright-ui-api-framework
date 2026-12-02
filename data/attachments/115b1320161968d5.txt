@@ -1,3 +1,0 @@
-Status: 200
-
-{"success":true,"data":{"id":"biller-654eecce","name":"biller-td606b","displayName":"Barad-Sen","category":"telecom","logoUrl":null,"description":"Ducimus ipsam veniam mollitia ab eum ullam.","supportedPaymentModes":["upi","credit_card","debit_card"],"fetchBillSupported":true,"partialPaymentAllowed":false,"minAmount":10,"maxAmount":50000,"customerIdLabel":"Customer ID","customerIdPattern":null,"isActive":true,"createdAt":"2026-12-01T18:26:20.444Z","updatedAt":"2026-12-01T18:26:20.444Z"},"meta":{"requestId":"47eca8c3-7962-4f5b-a5bd-e71883f3427b","timestamp":"2026-12-01T18:26:21.396Z","version":"v1"}}
