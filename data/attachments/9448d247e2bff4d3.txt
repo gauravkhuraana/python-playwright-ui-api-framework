@@ -1,3 +1,0 @@
-POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
-
-{"email":"zayan.pal.u-t6du@example.com","phone":"+912610131027","firstName":"Zayan","lastName":"Pal","kycStatus":"pending","address":{"line1":"H.No. 98\nChahal Circle","city":"Burhanpur","state":"Kerala","postalCode":"027504","country":"IN"}}

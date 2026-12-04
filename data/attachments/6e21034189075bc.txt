@@ -1,0 +1,3 @@
+Status: 201
+
+{"success":true,"data":{"id":"user-cd013026","email":"gunbir.vala.u-6gx5@example.com","phone":"+911757852038","firstName":"Gunbir","lastName":"Vala","kycStatus":"pending","address":{"line1":"41\nBansal Nagar","line2":null,"city":"Belgaum","state":"Odisha","postalCode":"392369","country":"IN"},"createdAt":"2026-12-04T02:45:34.686Z","updatedAt":"2026-12-04T02:45:34.686Z"},"meta":{"requestId":"f2cbbc4d-f68a-4f11-b5d5-518f9c6d103a","timestamp":"2026-12-04T02:45:35.045Z","version":"v1"}}

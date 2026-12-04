@@ -1,3 +1,0 @@
-POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
-
-{"email":"tristan.sura.u-tbjb@example.com","phone":"+913628496906","firstName":"Tristan","lastName":"Sura","kycStatus":"pending","address":{"line1":"H.No. 178\nNarula Street","city":"Jammu","state":"Madhya Pradesh","postalCode":"855155","country":"IN"}}

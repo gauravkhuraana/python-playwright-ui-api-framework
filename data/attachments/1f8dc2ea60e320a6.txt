@@ -1,3 +1,0 @@
-Status: 200
-
-{"access_token":"demo-jwt-token-456","token_type":"Bearer","expires_in":3600,"scope":"read:all write:all","created_at":1796254887}

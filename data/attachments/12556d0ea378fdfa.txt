@@ -1,0 +1,3 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers
+
+{"name":"biller-gaw0cm","displayName":"Tripathi, Nath and Raghavan","category":"telecom","description":"Optio eaque eligendi harum neque nemo ex.","minAmount":10,"maxAmount":50000,"fetchBillSupported":true,"partialPaymentAllowed":false,"supportedPaymentModes":["upi","credit_card","debit_card"],"isActive":true}
