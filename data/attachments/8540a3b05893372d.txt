@@ -1,0 +1,3 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+{"email":"mugdha.naik.u-6yo6@example.com","phone":"+917307730976","firstName":"Mugdha","lastName":"Naik","kycStatus":"pending","address":{"line1":"H.No. 813\nPau Path","city":"Dhule","state":"Goa","postalCode":"618870","country":"IN"}}

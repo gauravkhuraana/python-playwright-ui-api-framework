@@ -1,3 +1,0 @@
-POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
-
-{"email":"gunbir.vala.u-6gx5@example.com","phone":"+911757852038","firstName":"Gunbir","lastName":"Vala","kycStatus":"pending","address":{"line1":"41\nBansal Nagar","city":"Belgaum","state":"Odisha","postalCode":"392369","country":"IN"}}

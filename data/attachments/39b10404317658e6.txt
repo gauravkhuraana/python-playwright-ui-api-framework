@@ -1,0 +1,3 @@
+Status: 200
+
+{"success":true,"data":{"status":"healthy","service":"billpay-api","version":"v1","timestamp":"2026-12-05T10:00:55.439Z"},"meta":{"requestId":"48ca65db-1b2c-4ca7-819a-2d2baf34de75","timestamp":"2026-12-05T10:00:55.439Z","version":"v1"}}

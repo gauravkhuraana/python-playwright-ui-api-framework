@@ -1,3 +1,0 @@
-Status: 201
-
-{"success":true,"data":{"id":"user-22684d6b","email":"tejas.dubey.u-g8b7@example.com","phone":"+911135189714","firstName":"Tejas","lastName":"Dubey","kycStatus":"pending","address":{"line1":"775\nGill Chowk","line2":null,"city":"Bardhaman","state":"Haryana","postalCode":"897832","country":"IN"},"createdAt":"2026-12-04T02:45:35.107Z","updatedAt":"2026-12-04T02:45:35.107Z"},"meta":{"requestId":"da9bf82a-2105-4015-9885-c5772ba26259","timestamp":"2026-12-04T02:45:35.496Z","version":"v1"}}
