@@ -1,3 +1,0 @@
-Status: 201
-
-{"success":true,"data":{"id":"biller-9463e281","name":"biller-obdig9","displayName":"Mann, Contractor and Acharya","category":"broadband","logoUrl":null,"description":"Minus voluptas ut illum aliquid.","supportedPaymentModes":["upi","credit_card","debit_card"],"fetchBillSupported":true,"partialPaymentAllowed":false,"minAmount":10,"maxAmount":50000,"customerIdLabel":"Customer ID","customerIdPattern":null,"isActive":true,"createdAt":"2026-12-05T10:00:55.434Z","updatedAt":"2026-12-05T10:00:55.434Z"},"meta":{"requestId":"0a3398f6-4e2f-4dac-bcf3-9dec4b29ffab","timestamp":"2026-12-05T10:00:55.860Z","version":"v1"}}

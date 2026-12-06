@@ -1,3 +1,0 @@
-POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
-
-{"email":"raagini.sunder.u-iwb4@example.com","phone":"+918517513911","firstName":"Raagini","lastName":"Sunder","kycStatus":"pending","address":{"line1":"89\nMohan Marg","city":"Mehsana","state":"Nagaland","postalCode":"296337","country":"IN"}}

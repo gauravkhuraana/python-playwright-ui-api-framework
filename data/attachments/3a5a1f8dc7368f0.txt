@@ -1,3 +1,0 @@
-Status: 200
-
-{"success":true,"data":{"id":"user-76128eb6","email":"raagini.sunder.u-iwb4@example.com","phone":"+918517513911","firstName":"Updated","lastName":"Sunder","kycStatus":"pending","address":{"line1":"89\nMohan Marg","line2":null,"city":"Mehsana","state":"Nagaland","postalCode":"296337","country":"IN"},"createdAt":"2026-12-05T10:00:56.636Z","updatedAt":"2026-12-05T10:00:57.788Z"},"meta":{"requestId":"8007d8bd-b082-4130-9f28-95b3054fb313","timestamp":"2026-12-05T10:00:58.239Z","version":"v1"}}
