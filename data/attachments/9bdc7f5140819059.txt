@@ -1,3 +1,0 @@
-Status: 200
-
-{"success":true,"data":{"id":"user-8a251481","email":"teerth.arora.u-qa7d@example.com","phone":"+910353676673","firstName":"Updated","lastName":"Arora","kycStatus":"pending","address":{"line1":"062, Sant Zila","line2":null,"city":"Panvel","state":"Assam","postalCode":"563932","country":"IN"},"createdAt":"2026-12-06T09:44:28.401Z","updatedAt":"2026-12-06T09:44:29.702Z"},"meta":{"requestId":"f870f975-e90b-4909-9869-31f476b0efc6","timestamp":"2026-12-06T09:44:30.201Z","version":"v1"}}

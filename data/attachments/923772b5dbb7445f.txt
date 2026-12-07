@@ -1,3 +1,0 @@
-Status: 201
-
-{"success":true,"data":{"id":"biller-92be472e","name":"biller-iip3ho","displayName":"Virk, Nayak and Mohanty","category":"electricity","logoUrl":null,"description":"Nesciunt voluptates enim ex.","supportedPaymentModes":["upi","credit_card","debit_card"],"fetchBillSupported":true,"partialPaymentAllowed":false,"minAmount":10,"maxAmount":50000,"customerIdLabel":"Customer ID","customerIdPattern":null,"isActive":true,"createdAt":"2026-12-06T09:44:26.985Z","updatedAt":"2026-12-06T09:44:26.985Z"},"meta":{"requestId":"28665e14-442f-454e-a95d-55aae0cc2fcf","timestamp":"2026-12-06T09:44:27.491Z","version":"v1"}}

@@ -1,3 +1,0 @@
-POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
-
-{"email":"balendra.wadhwa.u-5ja1@example.com","phone":"+914354066536","firstName":"Balendra","lastName":"Wadhwa","kycStatus":"pending","address":{"line1":"11\nArora Road","city":"Hubli–Dharwad","state":"Assam","postalCode":"483974","country":"IN"}}

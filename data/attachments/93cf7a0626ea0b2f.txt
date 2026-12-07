@@ -1,3 +1,0 @@
-POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers
-
-{"name":"biller-iip3ho","displayName":"Virk, Nayak and Mohanty","category":"electricity","description":"Nesciunt voluptates enim ex.","minAmount":10,"maxAmount":50000,"fetchBillSupported":true,"partialPaymentAllowed":false,"supportedPaymentModes":["upi","credit_card","debit_card"],"isActive":true}

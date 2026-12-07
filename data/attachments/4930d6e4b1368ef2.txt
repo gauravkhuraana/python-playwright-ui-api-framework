@@ -1,3 +1,0 @@
-POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
-
-{"email":"teerth.arora.u-qa7d@example.com","phone":"+910353676673","firstName":"Teerth","lastName":"Arora","kycStatus":"pending","address":{"line1":"062, Sant Zila","city":"Panvel","state":"Assam","postalCode":"563932","country":"IN"}}

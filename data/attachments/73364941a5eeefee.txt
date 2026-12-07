@@ -1,0 +1,3 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+{"email":"abhiram.shetty.u-3rn1@example.com","phone":"+911023991922","firstName":"Abhiram","lastName":"Shetty","kycStatus":"pending","address":{"line1":"67/24\nAnand Zila","city":"Aurangabad","state":"Madhya Pradesh","postalCode":"871596","country":"IN"}}

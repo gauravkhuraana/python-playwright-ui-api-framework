@@ -1,0 +1,3 @@
+Status: 200
+
+{"success":true,"data":{"id":"user-a0a014dc","email":"abhiram.shetty.u-3rn1@example.com","phone":"+911023991922","firstName":"Updated","lastName":"Shetty","kycStatus":"pending","address":{"line1":"67/24\nAnand Zila","line2":null,"city":"Aurangabad","state":"Madhya Pradesh","postalCode":"871596","country":"IN"},"createdAt":"2026-12-07T10:51:30.015Z","updatedAt":"2026-12-07T10:51:30.957Z"},"meta":{"requestId":"537a82d4-8fbe-4fac-b43e-df1cd1732d03","timestamp":"2026-12-07T10:51:31.312Z","version":"v1"}}

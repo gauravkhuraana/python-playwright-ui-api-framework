@@ -1,3 +1,0 @@
-Status: 200
-
-{"success":true,"data":{"id":"user-39d57b1d","email":"balendra.wadhwa.u-5ja1@example.com","phone":"+914354066536","firstName":"Balendra","lastName":"Wadhwa","kycStatus":"pending","address":{"line1":"11\nArora Road","line2":null,"city":"Hubli–Dharwad","state":"Assam","postalCode":"483974","country":"IN"},"createdAt":"2026-12-06T09:44:27.805Z","updatedAt":"2026-12-06T09:44:27.805Z"},"meta":{"requestId":"be90b1ea-64cc-4673-9d54-f73b92df9523","timestamp":"2026-12-06T09:44:29.097Z","version":"v1"}}

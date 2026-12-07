@@ -1,0 +1,3 @@
+Status: 201
+
+{"success":true,"data":{"id":"user-60ab8751","email":"zayan.chopra.u-b0kc@example.com","phone":"+917338990801","firstName":"Zayan","lastName":"Chopra","kycStatus":"pending","address":{"line1":"67/92, Ghosh Circle","line2":null,"city":"Shimoga","state":"Manipur","postalCode":"579006","country":"IN"},"createdAt":"2026-12-07T10:51:29.641Z","updatedAt":"2026-12-07T10:51:29.641Z"},"meta":{"requestId":"840ffea1-61a9-408c-8eb0-d0abbfd868d5","timestamp":"2026-12-07T10:51:30.024Z","version":"v1"}}
