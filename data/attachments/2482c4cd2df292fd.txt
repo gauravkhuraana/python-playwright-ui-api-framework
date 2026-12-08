@@ -1,3 +1,0 @@
-POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
-
-{"email":"zayan.chopra.u-b0kc@example.com","phone":"+917338990801","firstName":"Zayan","lastName":"Chopra","kycStatus":"pending","address":{"line1":"67/92, Ghosh Circle","city":"Shimoga","state":"Manipur","postalCode":"579006","country":"IN"}}

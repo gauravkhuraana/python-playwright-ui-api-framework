@@ -1,3 +1,0 @@
-Status: 201
-
-{"success":true,"data":{"id":"biller-dbe600a5","name":"biller-6h1x84","displayName":"Char LLC","category":"electricity","logoUrl":null,"description":"Porro eaque tenetur facilis.","supportedPaymentModes":["upi","credit_card","debit_card"],"fetchBillSupported":true,"partialPaymentAllowed":false,"minAmount":10,"maxAmount":50000,"customerIdLabel":"Customer ID","customerIdPattern":null,"isActive":true,"createdAt":"2026-12-07T10:51:28.998Z","updatedAt":"2026-12-07T10:51:28.998Z"},"meta":{"requestId":"98f19add-a5a0-46ad-828b-e6b2e26f6ff0","timestamp":"2026-12-07T10:51:29.356Z","version":"v1"}}

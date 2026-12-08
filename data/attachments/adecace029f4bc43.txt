@@ -1,0 +1,3 @@
+Status: 200
+
+{"success":true,"data":{"id":"user-33b96b1e","email":"nitesh.ratti.u-c9hi@example.com","phone":"+914618604336","firstName":"Updated","lastName":"Ratti","kycStatus":"pending","address":{"line1":"H.No. 37\nChad Circle","line2":null,"city":"Hosur","state":"Arunachal Pradesh","postalCode":"480116","country":"IN"},"createdAt":"2026-12-08T12:41:52.212Z","updatedAt":"2026-12-08T12:41:53.188Z"},"meta":{"requestId":"d6ffc5f1-b7a3-4fb5-9883-4a9f63d2476c","timestamp":"2026-12-08T12:41:53.564Z","version":"v1"}}

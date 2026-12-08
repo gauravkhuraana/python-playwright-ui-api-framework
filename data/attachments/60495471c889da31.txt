@@ -1,0 +1,3 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+{"email":"xalak.mall.u-ev86@example.com","phone":"+912461830401","firstName":"Xalak","lastName":"Mall","kycStatus":"pending","address":{"line1":"H.No. 341\nMohan Nagar","city":"Bijapur","state":"Kerala","postalCode":"043438","country":"IN"}}

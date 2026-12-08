@@ -1,3 +1,0 @@
-Status: 200
-
-{"success":true,"data":{"deleted":true,"id":"user-a0a014dc"},"meta":{"requestId":"18f21c78-c202-4a69-ab56-615be829ea2f","timestamp":"2026-12-07T10:51:32.410Z","version":"v1"}}

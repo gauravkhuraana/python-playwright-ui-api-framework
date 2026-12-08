@@ -1,0 +1,3 @@
+Status: 200
+
+{"success":true,"data":{"deleted":true,"id":"biller-11907a53"},"meta":{"requestId":"cca390c9-8f34-4e88-9216-020db0e1155d","timestamp":"2026-12-08T12:41:53.765Z","version":"v1"}}
