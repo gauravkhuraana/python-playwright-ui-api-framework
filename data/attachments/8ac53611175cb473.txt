@@ -1,3 +1,0 @@
-Status: 200
-
-{"success":true,"data":{"id":"user-b0d76b01","email":"xalak.mall.u-ev86@example.com","phone":"+912461830401","firstName":"Xalak","lastName":"Mall","kycStatus":"pending","address":{"line1":"H.No. 341\nMohan Nagar","line2":null,"city":"Bijapur","state":"Kerala","postalCode":"043438","country":"IN"},"createdAt":"2026-12-08T12:41:51.827Z","updatedAt":"2026-12-08T12:41:51.827Z"},"meta":{"requestId":"4cd223d0-cc26-4df5-88fe-e3f4eb65a3bf","timestamp":"2026-12-08T12:41:52.809Z","version":"v1"}}

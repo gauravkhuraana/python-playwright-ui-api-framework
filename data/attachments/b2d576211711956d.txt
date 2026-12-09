@@ -1,2 +1,0 @@
-GET https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users/user-b0d76b01
-

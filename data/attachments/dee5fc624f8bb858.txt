@@ -1,0 +1,3 @@
+Status: 200
+
+{"success":true,"data":{"id":"user-8af2c7cd","email":"priya.gulati.u-gugj@example.com","phone":"+916004052518","firstName":"Updated","lastName":"Gulati","kycStatus":"pending","address":{"line1":"H.No. 41, Samra Marg","line2":null,"city":"Rewa","state":"Gujarat","postalCode":"772453","country":"IN"},"createdAt":"2026-12-09T14:02:39.605Z","updatedAt":"2026-12-09T14:02:41.051Z"},"meta":{"requestId":"4f8d0d35-094a-4ed9-919b-e193f0992ac5","timestamp":"2026-12-09T14:02:41.565Z","version":"v1"}}

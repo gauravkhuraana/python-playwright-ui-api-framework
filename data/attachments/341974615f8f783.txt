@@ -1,0 +1,2 @@
+DELETE https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers/biller-80de92ab
+

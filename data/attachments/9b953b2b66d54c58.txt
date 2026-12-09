@@ -1,0 +1,3 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+{"email":"ojas.grewal.u-90ta@example.com","phone":"+914068150902","firstName":"Ojas","lastName":"Grewal","kycStatus":"pending","address":{"line1":"H.No. 157, Ramachandran Road","city":"Davanagere","state":"Goa","postalCode":"761968","country":"IN"}}

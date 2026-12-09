@@ -1,0 +1,3 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+{"email":"priya.gulati.u-gugj@example.com","phone":"+916004052518","firstName":"Priya","lastName":"Gulati","kycStatus":"pending","address":{"line1":"H.No. 41, Samra Marg","city":"Rewa","state":"Gujarat","postalCode":"772453","country":"IN"}}
