@@ -1,0 +1,3 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+{"email":"faras.ramaswamy.u-2txu@example.com","phone":"+910110070537","firstName":"Faras","lastName":"Ramaswamy","kycStatus":"pending","address":{"line1":"01/636\nGrover Nagar","city":"Hubli–Dharwad","state":"Assam","postalCode":"486025","country":"IN"}}

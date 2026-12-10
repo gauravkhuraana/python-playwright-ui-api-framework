@@ -1,3 +1,0 @@
-Status: 201
-
-{"success":true,"data":{"id":"user-e65fd3bd","email":"ojas.grewal.u-90ta@example.com","phone":"+914068150902","firstName":"Ojas","lastName":"Grewal","kycStatus":"pending","address":{"line1":"H.No. 157, Ramachandran Road","line2":null,"city":"Davanagere","state":"Goa","postalCode":"761968","country":"IN"},"createdAt":"2026-12-09T14:02:39.195Z","updatedAt":"2026-12-09T14:02:39.195Z"},"meta":{"requestId":"c1f1744a-4ab3-43c6-ab02-3d454ae1226a","timestamp":"2026-12-09T14:02:39.798Z","version":"v1"}}

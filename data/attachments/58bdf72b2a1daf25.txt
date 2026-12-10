@@ -1,3 +1,0 @@
-PATCH https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users/user-8af2c7cd
-
-{"firstName":"Updated"}
