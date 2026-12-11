@@ -1,3 +1,0 @@
-Status: 201
-
-{"success":true,"data":{"id":"user-32211e2e","email":"faras.ramaswamy.u-2txu@example.com","phone":"+910110070537","firstName":"Faras","lastName":"Ramaswamy","kycStatus":"pending","address":{"line1":"01/636\nGrover Nagar","line2":null,"city":"Hubli–Dharwad","state":"Assam","postalCode":"486025","country":"IN"},"createdAt":"2026-12-10T16:14:37.558Z","updatedAt":"2026-12-10T16:14:37.558Z"},"meta":{"requestId":"88568057-d72c-4947-aa95-bf216553532a","timestamp":"2026-12-10T16:14:37.962Z","version":"v1"}}

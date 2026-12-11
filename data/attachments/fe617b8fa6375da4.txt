@@ -1,2 +1,0 @@
-DELETE https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users/user-32211e2e
-

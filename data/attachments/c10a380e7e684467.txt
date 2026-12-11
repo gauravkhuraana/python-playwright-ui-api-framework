@@ -1,0 +1,3 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+{"email":"madhavi.mahajan.u-hifz@example.com","phone":"+914570784819","firstName":"Madhavi","lastName":"Mahajan","kycStatus":"pending","address":{"line1":"78\nVenkatesh Path","city":"Firozabad","state":"Bihar","postalCode":"061819","country":"IN"}}

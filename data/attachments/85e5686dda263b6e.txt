@@ -1,0 +1,3 @@
+Status: 200
+
+{"success":true,"data":{"id":"biller-ec505fe6","name":"biller-er29t8","displayName":"Dey, Nanda and Madan","category":"gas","logoUrl":null,"description":"Quisquam esse quidem ad harum.","supportedPaymentModes":["upi","credit_card","debit_card"],"fetchBillSupported":true,"partialPaymentAllowed":false,"minAmount":10,"maxAmount":50000,"customerIdLabel":"Customer ID","customerIdPattern":null,"isActive":true,"createdAt":"2026-12-11T17:28:47.195Z","updatedAt":"2026-12-11T17:28:47.195Z"},"meta":{"requestId":"1ba7d591-79b4-45e3-aa55-283df855b4f6","timestamp":"2026-12-11T17:28:48.352Z","version":"v1"}}

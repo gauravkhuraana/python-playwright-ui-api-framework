@@ -1,3 +1,0 @@
-POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
-
-{"email":"mason.konda.u-ff1v@example.com","phone":"+917013813568","firstName":"Mason","lastName":"Konda","kycStatus":"pending","address":{"line1":"H.No. 99, Rau Road","city":"Moradabad","state":"Chhattisgarh","postalCode":"051862","country":"IN"}}

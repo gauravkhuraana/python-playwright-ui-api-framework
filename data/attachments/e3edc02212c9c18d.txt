@@ -1,3 +1,0 @@
-Status: 200
-
-{"success":true,"data":{"id":"user-90d711d6","email":"mason.konda.u-ff1v@example.com","phone":"+917013813568","firstName":"Updated","lastName":"Konda","kycStatus":"pending","address":{"line1":"H.No. 99, Rau Road","line2":null,"city":"Moradabad","state":"Chhattisgarh","postalCode":"051862","country":"IN"},"createdAt":"2026-12-10T16:14:38.199Z","updatedAt":"2026-12-10T16:14:39.569Z"},"meta":{"requestId":"5eeb2d25-1360-409a-ab13-e270b3c69db7","timestamp":"2026-12-10T16:14:40.098Z","version":"v1"}}

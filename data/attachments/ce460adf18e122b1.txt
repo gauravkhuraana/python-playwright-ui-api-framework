@@ -1,0 +1,3 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+{"email":"jonathan.srinivas.u-u8th@example.com","phone":"+917856787255","firstName":"Jonathan","lastName":"Srinivas","kycStatus":"pending","address":{"line1":"618\nOak Path","city":"Raichur","state":"Odisha","postalCode":"736662","country":"IN"}}

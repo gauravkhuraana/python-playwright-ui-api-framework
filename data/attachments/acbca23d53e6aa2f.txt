@@ -1,0 +1,3 @@
+Status: 200
+
+{"success":true,"data":{"id":"user-8ffd77f6","email":"jonathan.srinivas.u-u8th@example.com","phone":"+917856787255","firstName":"Updated","lastName":"Srinivas","kycStatus":"pending","address":{"line1":"618\nOak Path","line2":null,"city":"Raichur","state":"Odisha","postalCode":"736662","country":"IN"},"createdAt":"2026-12-11T17:28:48.526Z","updatedAt":"2026-12-11T17:28:49.700Z"},"meta":{"requestId":"52dee1be-a9a8-4707-bc7e-2e1c6d485376","timestamp":"2026-12-11T17:28:50.148Z","version":"v1"}}
