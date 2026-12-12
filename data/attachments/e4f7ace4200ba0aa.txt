@@ -1,0 +1,3 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+{"email":"mitali.banerjee.u-b4ol@example.com","phone":"+915667452951","firstName":"Mitali","lastName":"Banerjee","kycStatus":"pending","address":{"line1":"H.No. 231\nPatla Path","city":"Guntakal","state":"Punjab","postalCode":"275525","country":"IN"}}
