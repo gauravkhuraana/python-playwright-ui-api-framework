@@ -1,3 +1,0 @@
-POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
-
-{"email":"bhavani.nadig.u-ggfh@example.com","phone":"+917773265114","firstName":"Bhavani","lastName":"Nadig","kycStatus":"pending","address":{"line1":"H.No. 721, Sridhar Road","city":"Gurgaon","state":"Punjab","postalCode":"766230","country":"IN"}}

@@ -1,3 +1,0 @@
-Status: 200
-
-{"success":true,"data":{"id":"user-06458148","email":"bhavani.nadig.u-ggfh@example.com","phone":"+917773265114","firstName":"Updated","lastName":"Nadig","kycStatus":"pending","address":{"line1":"H.No. 721, Sridhar Road","line2":null,"city":"Gurgaon","state":"Punjab","postalCode":"766230","country":"IN"},"createdAt":"2026-12-12T16:21:12.040Z","updatedAt":"2026-12-12T16:21:13.300Z"},"meta":{"requestId":"73069c12-bb76-4b67-8f0e-fb39bcba0fde","timestamp":"2026-12-12T16:21:13.784Z","version":"v1"}}

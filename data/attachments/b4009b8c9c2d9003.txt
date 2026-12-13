@@ -1,0 +1,3 @@
+Status: 200
+
+{"success":true,"data":{"id":"user-81d63ff9","email":"saumya.rajagopalan.u-dklf@example.com","phone":"+911691504649","firstName":"Saumya","lastName":"Rajagopalan","kycStatus":"pending","address":{"line1":"25/198\nKhalsa","line2":null,"city":"Satara","state":"Rajasthan","postalCode":"261558","country":"IN"},"createdAt":"2026-12-13T15:21:03.095Z","updatedAt":"2026-12-13T15:21:03.095Z"},"meta":{"requestId":"73e8baf1-3363-4654-8ac8-1d64c65ec4f2","timestamp":"2026-12-13T15:21:03.999Z","version":"v1"}}

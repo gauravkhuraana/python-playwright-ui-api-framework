@@ -1,0 +1,3 @@
+Status: 200
+
+{"success":true,"data":{"id":"user-be74421f","email":"pranav.batra.u-aa3c@example.com","phone":"+915649185292","firstName":"Updated","lastName":"Batra","kycStatus":"pending","address":{"line1":"H.No. 322, Nigam Path","line2":null,"city":"Maheshtala","state":"Odisha","postalCode":"643426","country":"IN"},"createdAt":"2026-12-13T15:21:03.541Z","updatedAt":"2026-12-13T15:21:04.436Z"},"meta":{"requestId":"1685a649-7d8e-4ab6-9e4c-9bc9148960c7","timestamp":"2026-12-13T15:21:04.775Z","version":"v1"}}

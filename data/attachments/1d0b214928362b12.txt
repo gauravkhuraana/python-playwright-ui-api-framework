@@ -1,3 +1,0 @@
-Status: 201
-
-{"success":true,"data":{"id":"biller-7fe61f35","name":"biller-l39f1s","displayName":"Behl PLC","category":"broadband","logoUrl":null,"description":"Velit architecto quis cum quasi suscipit.","supportedPaymentModes":["upi","credit_card","debit_card"],"fetchBillSupported":true,"partialPaymentAllowed":false,"minAmount":10,"maxAmount":50000,"customerIdLabel":"Customer ID","customerIdPattern":null,"isActive":true,"createdAt":"2026-12-12T16:21:10.650Z","updatedAt":"2026-12-12T16:21:10.650Z"},"meta":{"requestId":"7ad119cf-a7ee-45eb-83e2-ccc2e02039cc","timestamp":"2026-12-12T16:21:11.141Z","version":"v1"}}
