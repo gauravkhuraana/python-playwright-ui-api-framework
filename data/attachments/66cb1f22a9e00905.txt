@@ -1,3 +1,0 @@
-POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
-
-{"email":"saumya.rajagopalan.u-dklf@example.com","phone":"+911691504649","firstName":"Saumya","lastName":"Rajagopalan","kycStatus":"pending","address":{"line1":"25/198\nKhalsa","city":"Satara","state":"Rajasthan","postalCode":"261558","country":"IN"}}

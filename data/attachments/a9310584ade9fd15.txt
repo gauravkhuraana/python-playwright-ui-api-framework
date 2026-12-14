@@ -1,3 +1,0 @@
-POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
-
-{"email":"pranav.batra.u-aa3c@example.com","phone":"+915649185292","firstName":"Pranav","lastName":"Batra","kycStatus":"pending","address":{"line1":"H.No. 322, Nigam Path","city":"Maheshtala","state":"Odisha","postalCode":"643426","country":"IN"}}

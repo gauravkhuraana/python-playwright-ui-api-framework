@@ -1,0 +1,3 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+{"email":"ganga.morar.u-z2bt@example.com","phone":"+914782718755","firstName":"Ganga","lastName":"Morar","kycStatus":"pending","address":{"line1":"H.No. 902, Gara Street","city":"Nagpur","state":"Meghalaya","postalCode":"477760","country":"IN"}}
