@@ -1,3 +1,0 @@
-Status: 200
-
-{"success":true,"data":{"id":"user-53cf2608","email":"ganga.morar.u-z2bt@example.com","phone":"+914782718755","firstName":"Updated","lastName":"Morar","kycStatus":"pending","address":{"line1":"H.No. 902, Gara Street","line2":null,"city":"Nagpur","state":"Meghalaya","postalCode":"477760","country":"IN"},"createdAt":"2026-12-14T16:42:35.074Z","updatedAt":"2026-12-14T16:42:36.233Z"},"meta":{"requestId":"8f945596-7a7f-4191-9c43-394473e47eb2","timestamp":"2026-12-14T16:42:36.664Z","version":"v1"}}

@@ -1,3 +1,0 @@
-Status: 201
-
-{"success":true,"data":{"id":"user-039f3993","email":"sathvik.chana.u-ji7d@example.com","phone":"+918078513471","firstName":"Sathvik","lastName":"Chana","kycStatus":"pending","address":{"line1":"97/86, Ahluwalia Path","line2":null,"city":"Bokaro","state":"Madhya Pradesh","postalCode":"780056","country":"IN"},"createdAt":"2026-12-14T16:42:34.585Z","updatedAt":"2026-12-14T16:42:34.585Z"},"meta":{"requestId":"34426f4c-054e-4bcb-91a2-f6116eb65ed2","timestamp":"2026-12-14T16:42:34.970Z","version":"v1"}}

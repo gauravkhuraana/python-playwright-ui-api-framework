@@ -1,3 +1,0 @@
-Status: 201
-
-{"success":true,"data":{"id":"biller-737db0e7","name":"biller-iusvh8","displayName":"Sengupta, Khanna and Keer","category":"electricity","logoUrl":null,"description":"Provident delectus quisquam.","supportedPaymentModes":["upi","credit_card","debit_card"],"fetchBillSupported":true,"partialPaymentAllowed":false,"minAmount":10,"maxAmount":50000,"customerIdLabel":"Customer ID","customerIdPattern":null,"isActive":true,"createdAt":"2026-12-14T16:42:33.874Z","updatedAt":"2026-12-14T16:42:33.874Z"},"meta":{"requestId":"005d9ceb-c052-44bd-939e-638a2b6c722f","timestamp":"2026-12-14T16:42:34.312Z","version":"v1"}}
