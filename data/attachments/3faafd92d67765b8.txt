@@ -1,3 +1,0 @@
-POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
-
-{"email":"joshua.dasgupta.u-3b4g@example.com","phone":"+916234815903","firstName":"Joshua","lastName":"Dasgupta","kycStatus":"pending","address":{"line1":"90/39\nRatti Zila","city":"Panipat","state":"Chhattisgarh","postalCode":"696725","country":"IN"}}

@@ -1,0 +1,3 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+{"email":"krishna.raman.u-8lb9@example.com","phone":"+910357391677","firstName":"Krishna","lastName":"Raman","kycStatus":"pending","address":{"line1":"727, Bawa Road","city":"Muzaffarpur","state":"Punjab","postalCode":"642609","country":"IN"}}

@@ -1,0 +1,3 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+{"email":"caleb.raja.u-6r5o@example.com","phone":"+912683193067","firstName":"Caleb","lastName":"Raja","kycStatus":"pending","address":{"line1":"H.No. 439, Golla Chowk","city":"Ulhasnagar","state":"Assam","postalCode":"893153","country":"IN"}}
