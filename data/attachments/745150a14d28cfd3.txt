@@ -1,3 +1,0 @@
-Status: 201
-
-{"success":true,"data":{"id":"user-1281a279","email":"caleb.raja.u-6r5o@example.com","phone":"+912683193067","firstName":"Caleb","lastName":"Raja","kycStatus":"pending","address":{"line1":"H.No. 439, Golla Chowk","line2":null,"city":"Ulhasnagar","state":"Assam","postalCode":"893153","country":"IN"},"createdAt":"2026-12-16T13:03:48.870Z","updatedAt":"2026-12-16T13:03:48.870Z"},"meta":{"requestId":"8794cfa3-1140-42f0-a6a9-b9d26aa5abf1","timestamp":"2026-12-16T13:03:49.344Z","version":"v1"}}

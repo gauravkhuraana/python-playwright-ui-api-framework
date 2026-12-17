@@ -1,0 +1,3 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+{"email":"yashawini.bumb.u-sbe4@example.com","phone":"+910711502193","firstName":"Yashawini","lastName":"Bumb","kycStatus":"pending","address":{"line1":"70\nBedi Road","city":"Bhilwara","state":"Uttar Pradesh","postalCode":"518995","country":"IN"}}

@@ -1,0 +1,3 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+{"email":"pranit.suri.u-j837@example.com","phone":"+916627171389","firstName":"Pranit","lastName":"Suri","kycStatus":"pending","address":{"line1":"14/81, Nori","city":"Kolhapur","state":"Bihar","postalCode":"418079","country":"IN"}}

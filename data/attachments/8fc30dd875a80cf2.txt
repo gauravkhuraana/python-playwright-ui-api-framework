@@ -1,3 +1,0 @@
-Status: 201
-
-{"success":true,"data":{"id":"user-ec4b6598","email":"krishna.raman.u-8lb9@example.com","phone":"+910357391677","firstName":"Krishna","lastName":"Raman","kycStatus":"pending","address":{"line1":"727, Bawa Road","line2":null,"city":"Muzaffarpur","state":"Punjab","postalCode":"642609","country":"IN"},"createdAt":"2026-12-16T13:03:48.503Z","updatedAt":"2026-12-16T13:03:48.503Z"},"meta":{"requestId":"24a2fc3b-2c5d-4a4e-95e3-669cdcf4c369","timestamp":"2026-12-16T13:03:49.007Z","version":"v1"}}

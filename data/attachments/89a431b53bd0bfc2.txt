@@ -1,0 +1,3 @@
+Status: 201
+
+{"success":true,"data":{"id":"user-f2473b8d","email":"yashawini.bumb.u-sbe4@example.com","phone":"+910711502193","firstName":"Yashawini","lastName":"Bumb","kycStatus":"pending","address":{"line1":"70\nBedi Road","line2":null,"city":"Bhilwara","state":"Uttar Pradesh","postalCode":"518995","country":"IN"},"createdAt":"2026-12-17T07:58:05.378Z","updatedAt":"2026-12-17T07:58:05.378Z"},"meta":{"requestId":"9fe9763f-93fe-4b28-847d-61a8e8cc9201","timestamp":"2026-12-17T07:58:05.724Z","version":"v1"}}
