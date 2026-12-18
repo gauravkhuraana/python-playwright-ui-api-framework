@@ -1,3 +1,0 @@
-Status: 201
-
-{"success":true,"data":{"id":"biller-f12e95d0","name":"biller-a6joes","displayName":"Ray, Kapoor and Bhatt","category":"water","logoUrl":null,"description":"Unde rem accusamus.","supportedPaymentModes":["upi","credit_card","debit_card"],"fetchBillSupported":true,"partialPaymentAllowed":false,"minAmount":10,"maxAmount":50000,"customerIdLabel":"Customer ID","customerIdPattern":null,"isActive":true,"createdAt":"2026-12-17T07:58:04.783Z","updatedAt":"2026-12-17T07:58:04.783Z"},"meta":{"requestId":"65b2dc46-a246-4b98-bce9-4eca4b698f16","timestamp":"2026-12-17T07:58:05.133Z","version":"v1"}}

@@ -1,3 +1,0 @@
-Status: 201
-
-{"success":true,"data":{"id":"user-995e5e62","email":"pranit.suri.u-j837@example.com","phone":"+916627171389","firstName":"Pranit","lastName":"Suri","kycStatus":"pending","address":{"line1":"14/81, Nori","line2":null,"city":"Kolhapur","state":"Bihar","postalCode":"418079","country":"IN"},"createdAt":"2026-12-17T07:58:05.698Z","updatedAt":"2026-12-17T07:58:05.698Z"},"meta":{"requestId":"dc066b9c-e1a5-463f-b27e-af10d415f8fc","timestamp":"2026-12-17T07:58:06.054Z","version":"v1"}}
