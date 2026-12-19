@@ -1,0 +1,3 @@
+Status: 200
+
+{"success":true,"data":{"id":"user-e9a9e165","email":"yashvi.salvi.u-cl6s@example.com","phone":"+914718947054","firstName":"Yashvi","lastName":"Salvi","kycStatus":"pending","address":{"line1":"H.No. 26\nDivan Street","line2":null,"city":"Bhalswa Jahangir Pur","state":"Arunachal Pradesh","postalCode":"577882","country":"IN"},"createdAt":"2026-12-19T07:18:30.448Z","updatedAt":"2026-12-19T07:18:30.448Z"},"meta":{"requestId":"8b1f655a-9adc-4941-b50c-72c0dd83fee0","timestamp":"2026-12-19T07:18:31.580Z","version":"v1"}}

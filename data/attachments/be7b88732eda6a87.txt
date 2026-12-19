@@ -1,3 +1,0 @@
-Status: 201
-
-{"success":true,"data":{"id":"user-f90dc2f0","email":"aradhana.kata.u-k50e@example.com","phone":"+913181040104","firstName":"Aradhana","lastName":"Kata","kycStatus":"pending","address":{"line1":"83/946\nAcharya Path","line2":null,"city":"Bharatpur","state":"Telangana","postalCode":"297708","country":"IN"},"createdAt":"2026-12-18T07:37:36.548Z","updatedAt":"2026-12-18T07:37:36.548Z"},"meta":{"requestId":"75fe7207-a117-4a84-ae52-ac7863d86b00","timestamp":"2026-12-18T07:37:36.974Z","version":"v1"}}

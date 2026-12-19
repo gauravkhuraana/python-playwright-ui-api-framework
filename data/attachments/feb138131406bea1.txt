@@ -1,0 +1,3 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+{"email":"raghav.lad.u-n8p1@example.com","phone":"+917352981275","firstName":"Raghav","lastName":"Lad","kycStatus":"pending","address":{"line1":"308\nIyengar Ganj","city":"Patiala","state":"Assam","postalCode":"642708","country":"IN"}}

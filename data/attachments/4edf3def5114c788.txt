@@ -1,3 +1,0 @@
-Status: 200
-
-{"success":true,"data":{"id":"user-6d66afbe","email":"gauri.batra.u-0r2v@example.com","phone":"+915178028133","firstName":"Gauri","lastName":"Batra","kycStatus":"pending","address":{"line1":"H.No. 36, Bedi Path","line2":null,"city":"Gandhidham","state":"Goa","postalCode":"837288","country":"IN"},"createdAt":"2026-12-18T07:37:36.112Z","updatedAt":"2026-12-18T07:37:36.112Z"},"meta":{"requestId":"649f2120-6727-4297-b335-569cc2b53a42","timestamp":"2026-12-18T07:37:37.238Z","version":"v1"}}

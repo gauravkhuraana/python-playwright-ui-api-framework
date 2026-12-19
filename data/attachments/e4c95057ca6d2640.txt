@@ -1,3 +1,0 @@
-POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
-
-{"email":"gauri.batra.u-0r2v@example.com","phone":"+915178028133","firstName":"Gauri","lastName":"Batra","kycStatus":"pending","address":{"line1":"H.No. 36, Bedi Path","city":"Gandhidham","state":"Goa","postalCode":"837288","country":"IN"}}
