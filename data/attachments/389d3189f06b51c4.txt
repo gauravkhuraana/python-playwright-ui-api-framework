@@ -1,3 +1,0 @@
-POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
-
-{"email":"yashvi.salvi.u-cl6s@example.com","phone":"+914718947054","firstName":"Yashvi","lastName":"Salvi","kycStatus":"pending","address":{"line1":"H.No. 26\nDivan Street","city":"Bhalswa Jahangir Pur","state":"Arunachal Pradesh","postalCode":"577882","country":"IN"}}

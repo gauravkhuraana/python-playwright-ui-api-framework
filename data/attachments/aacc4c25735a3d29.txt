@@ -1,3 +1,0 @@
-POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers
-
-{"name":"biller-35xd9k","displayName":"Goda, Vohra and Nagi","category":"gas","description":"Fuga modi alias veritatis.","minAmount":10,"maxAmount":50000,"fetchBillSupported":true,"partialPaymentAllowed":false,"supportedPaymentModes":["upi","credit_card","debit_card"],"isActive":true}

@@ -1,3 +1,0 @@
-Status: 200
-
-{"success":true,"data":{"id":"user-e4db7a93","email":"raghav.lad.u-n8p1@example.com","phone":"+917352981275","firstName":"Updated","lastName":"Lad","kycStatus":"pending","address":{"line1":"308\nIyengar Ganj","line2":null,"city":"Patiala","state":"Assam","postalCode":"642708","country":"IN"},"createdAt":"2026-12-19T07:18:30.843Z","updatedAt":"2026-12-19T07:18:31.986Z"},"meta":{"requestId":"b8d8fdd7-ec7d-42c6-8e35-95b5f8ac2dee","timestamp":"2026-12-19T07:18:32.410Z","version":"v1"}}

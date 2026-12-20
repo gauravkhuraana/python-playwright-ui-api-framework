@@ -1,3 +1,0 @@
-Status: 200
-
-{"success":true,"data":{"id":"biller-0df65375","name":"biller-35xd9k","displayName":"Goda, Vohra and Nagi","category":"gas","logoUrl":null,"description":"Fuga modi alias veritatis.","supportedPaymentModes":["upi","credit_card","debit_card"],"fetchBillSupported":true,"partialPaymentAllowed":false,"minAmount":10,"maxAmount":50000,"customerIdLabel":"Customer ID","customerIdPattern":null,"isActive":true,"createdAt":"2026-12-19T07:18:29.697Z","updatedAt":"2026-12-19T07:18:29.697Z"},"meta":{"requestId":"dc17fe0e-5265-44fb-accf-66c7f75c92e6","timestamp":"2026-12-19T07:18:30.838Z","version":"v1"}}

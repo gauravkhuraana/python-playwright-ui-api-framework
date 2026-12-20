@@ -1,0 +1,3 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+{"email":"yachana.vaidya.u-uy60@example.com","phone":"+910100218794","firstName":"Yachana","lastName":"Vaidya","kycStatus":"pending","address":{"line1":"57/36, Chaudhary Zila","city":"Shimoga","state":"Nagaland","postalCode":"991486","country":"IN"}}
