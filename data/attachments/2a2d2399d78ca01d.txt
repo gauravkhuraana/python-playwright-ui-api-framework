@@ -1,3 +1,0 @@
-Status: 201
-
-{"success":true,"data":{"id":"biller-bda0bf07","name":"biller-0qclls","displayName":"Mane PLC","category":"telecom","logoUrl":null,"description":"Soluta iure sit illum.","supportedPaymentModes":["upi","credit_card","debit_card"],"fetchBillSupported":true,"partialPaymentAllowed":false,"minAmount":10,"maxAmount":50000,"customerIdLabel":"Customer ID","customerIdPattern":null,"isActive":true,"createdAt":"2026-12-20T07:28:21.235Z","updatedAt":"2026-12-20T07:28:21.235Z"},"meta":{"requestId":"f293ee72-552b-416f-8085-870d868bcfa1","timestamp":"2026-12-20T07:28:22.341Z","version":"v1"}}

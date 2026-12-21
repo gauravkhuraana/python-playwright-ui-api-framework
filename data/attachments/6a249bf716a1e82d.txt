@@ -1,0 +1,3 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+{"email":"jagrati.pant.u-zan8@example.com","phone":"+919305092710","firstName":"Jagrati","lastName":"Pant","kycStatus":"pending","address":{"line1":"15\nContractor Zila","city":"Guwahati","state":"Maharashtra","postalCode":"033929","country":"IN"}}

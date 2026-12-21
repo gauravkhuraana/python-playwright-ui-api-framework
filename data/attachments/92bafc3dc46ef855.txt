@@ -1,3 +1,0 @@
-Status: 200
-
-{"success":true,"data":{"id":"user-d80adc27","email":"isaiah.agate.u-3lze@example.com","phone":"+911130927626","firstName":"Isaiah","lastName":"Agate","kycStatus":"pending","address":{"line1":"484, Arora Street","line2":null,"city":"Hosur","state":"Kerala","postalCode":"439279","country":"IN"},"createdAt":"2026-12-20T07:28:21.915Z","updatedAt":"2026-12-20T07:28:21.915Z"},"meta":{"requestId":"850c9732-a464-403f-a534-6426be19fb31","timestamp":"2026-12-20T07:28:22.961Z","version":"v1"}}

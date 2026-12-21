@@ -1,0 +1,3 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+{"email":"gaurav.savant.u-jzrw@example.com","phone":"+911608481984","firstName":"Gaurav","lastName":"Savant","kycStatus":"pending","address":{"line1":"981\nSaini","city":"Ichalkaranji","state":"Goa","postalCode":"863406","country":"IN"}}

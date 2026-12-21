@@ -1,3 +1,0 @@
-POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
-
-{"email":"isaiah.agate.u-3lze@example.com","phone":"+911130927626","firstName":"Isaiah","lastName":"Agate","kycStatus":"pending","address":{"line1":"484, Arora Street","city":"Hosur","state":"Kerala","postalCode":"439279","country":"IN"}}

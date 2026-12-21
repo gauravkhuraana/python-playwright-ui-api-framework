@@ -1,3 +1,0 @@
-Status: 201
-
-{"success":true,"data":{"id":"user-f3897630","email":"yachana.vaidya.u-uy60@example.com","phone":"+910100218794","firstName":"Yachana","lastName":"Vaidya","kycStatus":"pending","address":{"line1":"57/36, Chaudhary Zila","line2":null,"city":"Shimoga","state":"Nagaland","postalCode":"991486","country":"IN"},"createdAt":"2026-12-20T07:28:22.234Z","updatedAt":"2026-12-20T07:28:22.234Z"},"meta":{"requestId":"f459a749-585d-42a7-9c0e-7f205643a4e4","timestamp":"2026-12-20T07:28:22.592Z","version":"v1"}}
