@@ -1,0 +1,3 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+{"email":"lipika.kale.u-h0st@example.com","phone":"+915263502942","firstName":"Lipika","lastName":"Kale","kycStatus":"pending","address":{"line1":"H.No. 76, Gopal Nagar","city":"Aligarh","state":"Nagaland","postalCode":"694369","country":"IN"}}

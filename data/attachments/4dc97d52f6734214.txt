@@ -1,3 +1,0 @@
-Status: 200
-
-{"success":true,"data":{"id":"user-cb052539","email":"jagrati.pant.u-zan8@example.com","phone":"+919305092710","firstName":"Jagrati","lastName":"Pant","kycStatus":"pending","address":{"line1":"15\nContractor Zila","line2":null,"city":"Guwahati","state":"Maharashtra","postalCode":"033929","country":"IN"},"createdAt":"2026-12-21T08:15:26.694Z","updatedAt":"2026-12-21T08:15:26.694Z"},"meta":{"requestId":"90fbfb49-0afe-4422-adfe-aab7d4e9ceb1","timestamp":"2026-12-21T08:15:27.842Z","version":"v1"}}
