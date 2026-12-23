@@ -1,0 +1,3 @@
+Status: 201
+
+{"success":true,"data":{"id":"user-1b5e713e","email":"ranbir.varkey.u-z80a@example.com","phone":"+911591759312","firstName":"Ranbir","lastName":"Varkey","kycStatus":"pending","address":{"line1":"H.No. 264, Pingle Ganj","line2":null,"city":"Orai","state":"Jharkhand","postalCode":"739298","country":"IN"},"createdAt":"2026-12-23T08:10:02.321Z","updatedAt":"2026-12-23T08:10:02.321Z"},"meta":{"requestId":"325d676b-6078-40e8-9dd2-7c0fc1c3f415","timestamp":"2026-12-23T08:10:02.809Z","version":"v1"}}

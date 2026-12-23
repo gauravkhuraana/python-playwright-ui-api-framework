@@ -1,3 +1,0 @@
-POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers
-
-{"name":"biller-4vg2ky","displayName":"Sant-Karan","category":"electricity","description":"Ut sit ipsam at tempora possimus laboriosam asperiores.","minAmount":10,"maxAmount":50000,"fetchBillSupported":true,"partialPaymentAllowed":false,"supportedPaymentModes":["upi","credit_card","debit_card"],"isActive":true}

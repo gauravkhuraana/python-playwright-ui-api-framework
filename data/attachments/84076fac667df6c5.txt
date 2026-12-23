@@ -1,3 +1,0 @@
-POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
-
-{"email":"arya.dhingra.u-wfvy@example.com","phone":"+918271998661","firstName":"Arya","lastName":"Dhingra","kycStatus":"pending","address":{"line1":"H.No. 477, Sahni Street","city":"Muzaffarnagar","state":"Maharashtra","postalCode":"318616","country":"IN"}}

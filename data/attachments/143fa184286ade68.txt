@@ -1,3 +1,0 @@
-Status: 201
-
-{"success":true,"data":{"id":"user-fc61ce31","email":"arya.dhingra.u-wfvy@example.com","phone":"+918271998661","firstName":"Arya","lastName":"Dhingra","kycStatus":"pending","address":{"line1":"H.No. 477, Sahni Street","line2":null,"city":"Muzaffarnagar","state":"Maharashtra","postalCode":"318616","country":"IN"},"createdAt":"2026-12-22T08:19:38.232Z","updatedAt":"2026-12-22T08:19:38.232Z"},"meta":{"requestId":"474e8e4a-64ad-4a60-996c-5f449ca9d9c1","timestamp":"2026-12-22T08:19:38.716Z","version":"v1"}}
