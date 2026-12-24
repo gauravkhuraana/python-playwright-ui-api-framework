@@ -1,3 +1,0 @@
-Status: 201
-
-{"success":true,"data":{"id":"biller-c4c23c07","name":"biller-4oaoxi","displayName":"Dutta-Reddy","category":"telecom","logoUrl":null,"description":"Eaque aspernatur unde nostrum iusto consequatur.","supportedPaymentModes":["upi","credit_card","debit_card"],"fetchBillSupported":true,"partialPaymentAllowed":false,"minAmount":10,"maxAmount":50000,"customerIdLabel":"Customer ID","customerIdPattern":null,"isActive":true,"createdAt":"2026-12-23T08:10:00.746Z","updatedAt":"2026-12-23T08:10:00.746Z"},"meta":{"requestId":"7b69df90-8a32-451e-8909-add1672e7697","timestamp":"2026-12-23T08:10:01.235Z","version":"v1"}}

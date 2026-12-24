@@ -1,3 +1,0 @@
-POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/billers
-
-{"name":"biller-4oaoxi","displayName":"Dutta-Reddy","category":"telecom","description":"Eaque aspernatur unde nostrum iusto consequatur.","minAmount":10,"maxAmount":50000,"fetchBillSupported":true,"partialPaymentAllowed":false,"supportedPaymentModes":["upi","credit_card","debit_card"],"isActive":true}

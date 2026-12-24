@@ -1,0 +1,3 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+{"email":"chakrika.varty.u-ahbx@example.com","phone":"+912181507144","firstName":"Chakrika","lastName":"Varty","kycStatus":"pending","address":{"line1":"11/47, Date Circle","city":"Berhampur","state":"Bihar","postalCode":"229651","country":"IN"}}

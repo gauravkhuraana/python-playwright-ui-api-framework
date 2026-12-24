@@ -1,3 +1,0 @@
-Status: 201
-
-{"success":true,"data":{"id":"user-e41765b5","email":"yadavi.hegde.u-fg52@example.com","phone":"+916605954478","firstName":"Yadavi","lastName":"Hegde","kycStatus":"pending","address":{"line1":"52, Acharya Street","line2":null,"city":"Chittoor","state":"Odisha","postalCode":"077268","country":"IN"},"createdAt":"2026-12-23T08:10:01.617Z","updatedAt":"2026-12-23T08:10:01.617Z"},"meta":{"requestId":"bef0f8ca-03a7-4c04-a16e-8345f3d22747","timestamp":"2026-12-23T08:10:02.108Z","version":"v1"}}
