@@ -1,3 +1,0 @@
-Status: 200
-
-{"success":true,"data":{"id":"user-810938ef","email":"chakrika.varty.u-ahbx@example.com","phone":"+912181507144","firstName":"Chakrika","lastName":"Varty","kycStatus":"pending","address":{"line1":"11/47, Date Circle","line2":null,"city":"Berhampur","state":"Bihar","postalCode":"229651","country":"IN"},"createdAt":"2026-12-24T08:07:59.477Z","updatedAt":"2026-12-24T08:07:59.477Z"},"meta":{"requestId":"90db9e00-c30f-4e8a-819d-83261e00927a","timestamp":"2026-12-24T08:08:00.681Z","version":"v1"}}

@@ -1,0 +1,3 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+{"email":"isha.narayan.u-owcl@example.com","phone":"+913425175219","firstName":"Isha","lastName":"Narayan","kycStatus":"pending","address":{"line1":"62, Yogi Path","city":"Bhusawal","state":"Uttar Pradesh","postalCode":"345317","country":"IN"}}

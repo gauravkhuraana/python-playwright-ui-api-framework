@@ -1,0 +1,3 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+{"email":"ekaja.loyal.u-b416@example.com","phone":"+917264363603","firstName":"Ekaja","lastName":"Loyal","kycStatus":"pending","address":{"line1":"08/52\nRajan Zila","city":"Maheshtala","state":"Maharashtra","postalCode":"791625","country":"IN"}}

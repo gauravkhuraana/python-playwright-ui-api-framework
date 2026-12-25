@@ -1,0 +1,3 @@
+Status: 200
+
+{"success":true,"data":{"id":"biller-4960c9b8","name":"biller-v9axqx","displayName":"Nori-Batta","category":"broadband","logoUrl":null,"description":"Maiores qui dolorem dolores aperiam repellendus.","supportedPaymentModes":["upi","credit_card","debit_card"],"fetchBillSupported":true,"partialPaymentAllowed":false,"minAmount":10,"maxAmount":50000,"customerIdLabel":"Customer ID","customerIdPattern":null,"isActive":true,"createdAt":"2026-12-25T08:26:20.287Z","updatedAt":"2026-12-25T08:26:20.287Z"},"meta":{"requestId":"89d686c8-79c4-44da-bab2-d67d514f8110","timestamp":"2026-12-25T08:26:21.297Z","version":"v1"}}

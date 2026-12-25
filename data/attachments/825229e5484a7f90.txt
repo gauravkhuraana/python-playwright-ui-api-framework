@@ -1,3 +1,0 @@
-Status: 201
-
-{"success":true,"data":{"id":"user-8d2faf26","email":"waida.brahmbhatt.u-hwxl@example.com","phone":"+914971294921","firstName":"Waida","lastName":"Brahmbhatt","kycStatus":"pending","address":{"line1":"37\nJha Zila","line2":null,"city":"Phagwara","state":"Manipur","postalCode":"770674","country":"IN"},"createdAt":"2026-12-24T08:07:59.893Z","updatedAt":"2026-12-24T08:07:59.893Z"},"meta":{"requestId":"b02f9964-3a29-47fa-b3f0-0bd6c1d0c8bb","timestamp":"2026-12-24T08:08:00.376Z","version":"v1"}}
