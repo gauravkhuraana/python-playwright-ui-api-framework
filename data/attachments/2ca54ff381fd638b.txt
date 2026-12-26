@@ -1,0 +1,3 @@
+Status: 201
+
+{"success":true,"data":{"id":"user-0ec108cd","email":"netra.sankar.u-j8o1@example.com","phone":"+912983629367","firstName":"Netra","lastName":"Sankar","kycStatus":"pending","address":{"line1":"H.No. 141, Bath Path","line2":null,"city":"Ambala","state":"Mizoram","postalCode":"223892","country":"IN"},"createdAt":"2026-12-26T08:00:59.769Z","updatedAt":"2026-12-26T08:00:59.769Z"},"meta":{"requestId":"f128fdf7-e048-489b-af98-a485a2d77913","timestamp":"2026-12-26T08:01:00.166Z","version":"v1"}}

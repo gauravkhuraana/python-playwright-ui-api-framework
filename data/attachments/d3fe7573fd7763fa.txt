@@ -1,3 +1,0 @@
-Status: 201
-
-{"success":true,"data":{"id":"user-767e6fd7","email":"isha.narayan.u-owcl@example.com","phone":"+913425175219","firstName":"Isha","lastName":"Narayan","kycStatus":"pending","address":{"line1":"62, Yogi Path","line2":null,"city":"Bhusawal","state":"Uttar Pradesh","postalCode":"345317","country":"IN"},"createdAt":"2026-12-25T08:26:21.264Z","updatedAt":"2026-12-25T08:26:21.264Z"},"meta":{"requestId":"3de73ead-177b-4e99-ab54-54e093f912ff","timestamp":"2026-12-25T08:26:21.606Z","version":"v1"}}

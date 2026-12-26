@@ -1,0 +1,3 @@
+Status: 201
+
+{"success":true,"data":{"id":"biller-26269d56","name":"biller-ut54pr","displayName":"Ganesan-Golla","category":"electricity","logoUrl":null,"description":"Voluptatibus fugit blanditiis.","supportedPaymentModes":["upi","credit_card","debit_card"],"fetchBillSupported":true,"partialPaymentAllowed":false,"minAmount":10,"maxAmount":50000,"customerIdLabel":"Customer ID","customerIdPattern":null,"isActive":true,"createdAt":"2026-12-26T08:00:59.153Z","updatedAt":"2026-12-26T08:00:59.153Z"},"meta":{"requestId":"085aede3-4a51-4365-ba39-2f5453159087","timestamp":"2026-12-26T08:00:59.678Z","version":"v1"}}

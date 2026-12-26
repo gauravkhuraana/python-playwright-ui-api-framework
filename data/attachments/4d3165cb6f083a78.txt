@@ -1,0 +1,3 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+{"email":"udarsh.radhakrishnan.u-eser@example.com","phone":"+915380969395","firstName":"Udarsh","lastName":"Radhakrishnan","kycStatus":"pending","address":{"line1":"H.No. 19, Kumar Ganj","city":"Saharsa","state":"Haryana","postalCode":"537758","country":"IN"}}
