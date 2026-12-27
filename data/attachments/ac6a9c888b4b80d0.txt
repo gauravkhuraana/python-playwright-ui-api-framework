@@ -1,0 +1,3 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+{"email":"chanchal.badami.u-mthr@example.com","phone":"+914757278670","firstName":"Chanchal","lastName":"Badami","kycStatus":"pending","address":{"line1":"99/21, Prasad Nagar","city":"Agartala","state":"Sikkim","postalCode":"933790","country":"IN"}}

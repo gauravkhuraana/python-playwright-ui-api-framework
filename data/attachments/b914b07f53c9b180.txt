@@ -1,0 +1,3 @@
+Status: 200
+
+{"success":true,"data":{"id":"user-c8cf6a9a","email":"arjun.bhargava.u-pwak@example.com","phone":"+914378231982","firstName":"Arjun","lastName":"Bhargava","kycStatus":"pending","address":{"line1":"92/535\nMajumdar","line2":null,"city":"Bhiwani","state":"Kerala","postalCode":"023494","country":"IN"},"createdAt":"2026-12-27T08:02:07.606Z","updatedAt":"2026-12-27T08:02:07.606Z"},"meta":{"requestId":"695b0dd8-25e8-4390-9427-e6055d9e4823","timestamp":"2026-12-27T08:02:08.661Z","version":"v1"}}
