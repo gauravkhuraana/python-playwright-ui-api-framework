@@ -1,0 +1,3 @@
+Status: 200
+
+{"success":true,"data":{"id":"user-3129c72c","email":"banjeet.gade.u-7zls@example.com","phone":"+915003732984","firstName":"Banjeet","lastName":"Gade","kycStatus":"pending","address":{"line1":"13, Gera Circle","line2":null,"city":"Nizamabad","state":"Tripura","postalCode":"050141","country":"IN"},"createdAt":"2026-12-28T09:10:09.420Z","updatedAt":"2026-12-28T09:10:09.420Z"},"meta":{"requestId":"15796004-5086-433f-81a9-a2b450c64da4","timestamp":"2026-12-28T09:10:10.551Z","version":"v1"}}

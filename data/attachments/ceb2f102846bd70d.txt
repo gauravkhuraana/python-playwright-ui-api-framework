@@ -1,0 +1,3 @@
+Status: 201
+
+{"success":true,"data":{"id":"user-ad066cb4","email":"wazir.chokshi.u-dyyr@example.com","phone":"+911054631702","firstName":"Wazir","lastName":"Chokshi","kycStatus":"pending","address":{"line1":"49/045\nKamdar Street","line2":null,"city":"Chittoor","state":"Manipur","postalCode":"209238","country":"IN"},"createdAt":"2026-12-28T09:10:09.860Z","updatedAt":"2026-12-28T09:10:09.860Z"},"meta":{"requestId":"9c1cde9c-8578-4ae3-884e-dedcf5b974db","timestamp":"2026-12-28T09:10:10.284Z","version":"v1"}}

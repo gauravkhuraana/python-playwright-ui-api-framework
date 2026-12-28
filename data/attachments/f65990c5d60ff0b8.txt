@@ -1,3 +1,0 @@
-POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
-
-{"email":"arjun.bhargava.u-pwak@example.com","phone":"+914378231982","firstName":"Arjun","lastName":"Bhargava","kycStatus":"pending","address":{"line1":"92/535\nMajumdar","city":"Bhiwani","state":"Kerala","postalCode":"023494","country":"IN"}}

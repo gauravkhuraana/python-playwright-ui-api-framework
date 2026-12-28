@@ -1,3 +1,0 @@
-Status: 200
-
-{"success":true,"data":{"id":"biller-3b7f1b75","name":"biller-saa3rx","displayName":"Edwin PLC","category":"telecom","logoUrl":null,"description":"Id corporis asperiores provident doloremque ea amet.","supportedPaymentModes":["upi","credit_card","debit_card"],"fetchBillSupported":true,"partialPaymentAllowed":false,"minAmount":10,"maxAmount":50000,"customerIdLabel":"Customer ID","customerIdPattern":null,"isActive":true,"createdAt":"2026-12-27T08:02:06.815Z","updatedAt":"2026-12-27T08:02:06.815Z"},"meta":{"requestId":"b91caae8-8e93-432a-a65c-5cf87e9e9254","timestamp":"2026-12-27T08:02:07.882Z","version":"v1"}}

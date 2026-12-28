@@ -1,0 +1,3 @@
+Status: 200
+
+{"success":true,"data":{"id":"biller-f52bf4dd","name":"biller-r4c2tn","displayName":"Khare PLC","category":"gas","logoUrl":null,"description":"Dolorem ratione fugiat cumque optio distinctio quod quasi.","supportedPaymentModes":["upi","credit_card","debit_card"],"fetchBillSupported":true,"partialPaymentAllowed":false,"minAmount":10,"maxAmount":50000,"customerIdLabel":"Customer ID","customerIdPattern":null,"isActive":true,"createdAt":"2026-12-28T09:10:08.688Z","updatedAt":"2026-12-28T09:10:08.688Z"},"meta":{"requestId":"874826a3-17c0-48f9-8f79-48a1b1c84371","timestamp":"2026-12-28T09:10:09.849Z","version":"v1"}}

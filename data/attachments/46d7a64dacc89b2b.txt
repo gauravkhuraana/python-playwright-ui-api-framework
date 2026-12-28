@@ -1,3 +1,0 @@
-Status: 201
-
-{"success":true,"data":{"id":"user-3c5c51cf","email":"chanchal.badami.u-mthr@example.com","phone":"+914757278670","firstName":"Chanchal","lastName":"Badami","kycStatus":"pending","address":{"line1":"99/21, Prasad Nagar","line2":null,"city":"Agartala","state":"Sikkim","postalCode":"933790","country":"IN"},"createdAt":"2026-12-27T08:02:07.950Z","updatedAt":"2026-12-27T08:02:07.950Z"},"meta":{"requestId":"a9374a38-6559-48fa-aa6a-c75e8acc6077","timestamp":"2026-12-27T08:02:08.336Z","version":"v1"}}
