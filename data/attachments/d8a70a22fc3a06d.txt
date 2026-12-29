@@ -1,0 +1,3 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+{"email":"riya.tak.u-i8u1@example.com","phone":"+915020708548","firstName":"Riya","lastName":"Tak","kycStatus":"pending","address":{"line1":"137, Doshi Road","city":"Chennai","state":"Kerala","postalCode":"826764","country":"IN"}}

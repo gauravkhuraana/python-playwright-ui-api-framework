@@ -1,0 +1,3 @@
+Status: 201
+
+{"success":true,"data":{"id":"user-1de0a83e","email":"wazir.bora.u-eq83@example.com","phone":"+918293958377","firstName":"Wazir","lastName":"Bora","kycStatus":"pending","address":{"line1":"060\nChaudhari Ganj","line2":null,"city":"Guntakal","state":"Sikkim","postalCode":"383257","country":"IN"},"createdAt":"2026-12-29T08:59:48.381Z","updatedAt":"2026-12-29T08:59:48.381Z"},"meta":{"requestId":"205b0292-68af-49ab-8ae8-d5561c9e5e8a","timestamp":"2026-12-29T08:59:48.849Z","version":"v1"}}

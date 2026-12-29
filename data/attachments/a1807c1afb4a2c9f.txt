@@ -1,0 +1,3 @@
+Status: 200
+
+{"success":true,"data":{"id":"biller-f51f1a09","name":"biller-q9zz58","displayName":"Mishra-Grover","category":"electricity","logoUrl":null,"description":"Veniam provident perspiciatis voluptatibus delectus excepturi sed.","supportedPaymentModes":["upi","credit_card","debit_card"],"fetchBillSupported":true,"partialPaymentAllowed":false,"minAmount":10,"maxAmount":50000,"customerIdLabel":"Customer ID","customerIdPattern":null,"isActive":true,"createdAt":"2026-12-29T08:59:47.146Z","updatedAt":"2026-12-29T08:59:47.146Z"},"meta":{"requestId":"422148b3-f12b-469a-a0eb-6f15a588fd39","timestamp":"2026-12-29T08:59:48.395Z","version":"v1"}}
