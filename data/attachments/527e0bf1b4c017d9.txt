@@ -1,3 +1,0 @@
-Status: 200
-
-{"success":true,"data":{"id":"user-34556181","email":"riya.tak.u-i8u1@example.com","phone":"+915020708548","firstName":"Riya","lastName":"Tak","kycStatus":"pending","address":{"line1":"137, Doshi Road","line2":null,"city":"Chennai","state":"Kerala","postalCode":"826764","country":"IN"},"createdAt":"2026-12-29T08:59:47.901Z","updatedAt":"2026-12-29T08:59:47.901Z"},"meta":{"requestId":"b895a8ac-aab6-4326-a86c-687842ae18f7","timestamp":"2026-12-29T08:59:49.096Z","version":"v1"}}

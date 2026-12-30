@@ -1,3 +1,0 @@
-POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
-
-{"email":"wazir.bora.u-eq83@example.com","phone":"+918293958377","firstName":"Wazir","lastName":"Bora","kycStatus":"pending","address":{"line1":"060\nChaudhari Ganj","city":"Guntakal","state":"Sikkim","postalCode":"383257","country":"IN"}}
