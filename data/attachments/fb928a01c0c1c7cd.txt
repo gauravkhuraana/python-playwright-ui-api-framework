@@ -1,3 +1,0 @@
-Status: 201
-
-{"success":true,"data":{"id":"user-a47b6209","email":"karan.roy.u-fc93@example.com","phone":"+917272187992","firstName":"Karan","lastName":"Roy","kycStatus":"pending","address":{"line1":"058, Sinha Circle","line2":null,"city":"Berhampur","state":"Telangana","postalCode":"121134","country":"IN"},"createdAt":"2026-12-30T08:53:57.066Z","updatedAt":"2026-12-30T08:53:57.066Z"},"meta":{"requestId":"79f7bc56-cd7e-45c5-ad80-d6418e362e5e","timestamp":"2026-12-30T08:53:57.442Z","version":"v1"}}

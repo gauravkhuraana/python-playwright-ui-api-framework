@@ -1,3 +1,0 @@
-POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
-
-{"email":"mohammed.seth.u-xvs7@example.com","phone":"+916824770861","firstName":"Mohammed","lastName":"Seth","kycStatus":"pending","address":{"line1":"48, Saraf","city":"Haridwar","state":"Punjab","postalCode":"099455","country":"IN"}}

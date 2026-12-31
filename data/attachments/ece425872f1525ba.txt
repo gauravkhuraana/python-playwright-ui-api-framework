@@ -1,0 +1,3 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+{"email":"lavanya.setty.u-c4mh@example.com","phone":"+918053617113","firstName":"Lavanya","lastName":"Setty","kycStatus":"pending","address":{"line1":"00/878, Shukla Path","city":"Cuttack","state":"Punjab","postalCode":"372517","country":"IN"}}

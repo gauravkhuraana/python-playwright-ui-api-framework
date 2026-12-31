@@ -1,3 +1,0 @@
-POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
-
-{"email":"karan.roy.u-fc93@example.com","phone":"+917272187992","firstName":"Karan","lastName":"Roy","kycStatus":"pending","address":{"line1":"058, Sinha Circle","city":"Berhampur","state":"Telangana","postalCode":"121134","country":"IN"}}

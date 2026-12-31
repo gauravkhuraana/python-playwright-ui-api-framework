@@ -1,3 +1,0 @@
-Status: 200
-
-{"success":true,"data":{"id":"biller-ac9f36e5","name":"biller-2lihnz","displayName":"Dixit, Vala and Ramaswamy","category":"broadband","logoUrl":null,"description":"Distinctio magni distinctio eveniet consequuntur quis.","supportedPaymentModes":["upi","credit_card","debit_card"],"fetchBillSupported":true,"partialPaymentAllowed":false,"minAmount":10,"maxAmount":50000,"customerIdLabel":"Customer ID","customerIdPattern":null,"isActive":true,"createdAt":"2026-12-30T08:53:56.465Z","updatedAt":"2026-12-30T08:53:56.465Z"},"meta":{"requestId":"53d7b79d-5db9-4f8d-abf3-7c15b76f3afc","timestamp":"2026-12-30T08:53:57.424Z","version":"v1"}}

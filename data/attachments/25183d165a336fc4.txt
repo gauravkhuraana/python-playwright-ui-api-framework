@@ -1,0 +1,3 @@
+Status: 201
+
+{"success":true,"data":{"id":"user-997d85c0","email":"vinaya.reddy.u-kde9@example.com","phone":"+918741365302","firstName":"Vinaya","lastName":"Reddy","kycStatus":"pending","address":{"line1":"H.No. 53, Biswas Zila","line2":null,"city":"Dehri","state":"Arunachal Pradesh","postalCode":"274921","country":"IN"},"createdAt":"2026-12-31T08:52:04.008Z","updatedAt":"2026-12-31T08:52:04.008Z"},"meta":{"requestId":"b22da850-cfcd-45a9-92b1-8285797a5c8c","timestamp":"2026-12-31T08:52:04.481Z","version":"v1"}}

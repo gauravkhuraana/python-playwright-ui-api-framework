@@ -1,3 +1,0 @@
-Status: 201
-
-{"success":true,"data":{"id":"user-9e47ca39","email":"mohammed.seth.u-xvs7@example.com","phone":"+916824770861","firstName":"Mohammed","lastName":"Seth","kycStatus":"pending","address":{"line1":"48, Saraf","line2":null,"city":"Haridwar","state":"Punjab","postalCode":"099455","country":"IN"},"createdAt":"2026-12-30T08:53:57.420Z","updatedAt":"2026-12-30T08:53:57.420Z"},"meta":{"requestId":"5f5e52f1-ce8a-4035-8e08-c5788d811fab","timestamp":"2026-12-30T08:53:57.783Z","version":"v1"}}
