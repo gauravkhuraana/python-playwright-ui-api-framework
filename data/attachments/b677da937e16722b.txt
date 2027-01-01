@@ -1,0 +1,3 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+{"email":"indrajit.hora.u-5e40@example.com","phone":"+917123678454","firstName":"Indrajit","lastName":"Hora","kycStatus":"pending","address":{"line1":"H.No. 677\nMukherjee Road","city":"Shahjahanpur","state":"Chhattisgarh","postalCode":"789743","country":"IN"}}

@@ -1,3 +1,0 @@
-Status: 200
-
-{"success":true,"data":{"id":"user-b8dc8328","email":"lavanya.setty.u-c4mh@example.com","phone":"+918053617113","firstName":"Updated","lastName":"Setty","kycStatus":"pending","address":{"line1":"00/878, Shukla Path","line2":null,"city":"Cuttack","state":"Punjab","postalCode":"372517","country":"IN"},"createdAt":"2026-12-31T08:52:04.493Z","updatedAt":"2026-12-31T08:52:05.734Z"},"meta":{"requestId":"297f7037-fd55-4ec4-ac44-8823dd8aa3c0","timestamp":"2026-12-31T08:52:06.210Z","version":"v1"}}
