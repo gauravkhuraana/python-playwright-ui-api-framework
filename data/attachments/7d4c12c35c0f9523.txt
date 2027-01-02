@@ -1,0 +1,3 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+{"email":"caleb.chawla.u-9fg7@example.com","phone":"+916154580134","firstName":"Caleb","lastName":"Chawla","kycStatus":"pending","address":{"line1":"59/35\nShroff Nagar","city":"Satna","state":"Tamil Nadu","postalCode":"154102","country":"IN"}}

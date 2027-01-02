@@ -1,0 +1,3 @@
+Status: 201
+
+{"success":true,"data":{"id":"biller-17193852","name":"biller-gghfwp","displayName":"Minhas, Barman and Kade","category":"electricity","logoUrl":null,"description":"Quibusdam dolores placeat repellat non delectus.","supportedPaymentModes":["upi","credit_card","debit_card"],"fetchBillSupported":true,"partialPaymentAllowed":false,"minAmount":10,"maxAmount":50000,"customerIdLabel":"Customer ID","customerIdPattern":null,"isActive":true,"createdAt":"2027-01-02T08:43:00.000Z","updatedAt":"2027-01-02T08:43:00.000Z"},"meta":{"requestId":"1829dfbd-8180-4cb4-824b-df1af8b37dfe","timestamp":"2027-01-02T08:43:00.372Z","version":"v1"}}

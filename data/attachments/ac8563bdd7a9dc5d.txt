@@ -1,0 +1,3 @@
+Status: 201
+
+{"success":true,"data":{"id":"user-8bc9871a","email":"neha.thaker.u-pm9f@example.com","phone":"+919262881991","firstName":"Neha","lastName":"Thaker","kycStatus":"pending","address":{"line1":"H.No. 263, Joshi Ganj","line2":null,"city":"Mirzapur","state":"Uttarakhand","postalCode":"340661","country":"IN"},"createdAt":"2027-01-02T08:43:00.980Z","updatedAt":"2027-01-02T08:43:00.980Z"},"meta":{"requestId":"5be2cfeb-971f-4e46-a12f-2988d0a48223","timestamp":"2027-01-02T08:43:01.339Z","version":"v1"}}

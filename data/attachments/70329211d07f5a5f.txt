@@ -1,3 +1,0 @@
-Status: 200
-
-{"success":true,"data":{"id":"user-513052de","email":"indrajit.hora.u-5e40@example.com","phone":"+917123678454","firstName":"Indrajit","lastName":"Hora","kycStatus":"pending","address":{"line1":"H.No. 677\nMukherjee Road","line2":null,"city":"Shahjahanpur","state":"Chhattisgarh","postalCode":"789743","country":"IN"},"createdAt":"2027-01-01T09:08:08.526Z","updatedAt":"2027-01-01T09:08:08.526Z"},"meta":{"requestId":"d2f7c191-84d0-4831-afc1-97823db43086","timestamp":"2027-01-01T09:08:09.779Z","version":"v1"}}

@@ -1,0 +1,3 @@
+POST https://billpay-api.gauravkhurana-practice-api.workers.dev/v1/users
+
+{"email":"neha.thaker.u-pm9f@example.com","phone":"+919262881991","firstName":"Neha","lastName":"Thaker","kycStatus":"pending","address":{"line1":"H.No. 263, Joshi Ganj","city":"Mirzapur","state":"Uttarakhand","postalCode":"340661","country":"IN"}}

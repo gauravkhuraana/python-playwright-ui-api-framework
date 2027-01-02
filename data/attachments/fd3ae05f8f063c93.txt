@@ -1,3 +1,0 @@
-Status: 201
-
-{"success":true,"data":{"id":"user-7b328a9a","email":"neel.sant.u-2kvp@example.com","phone":"+918916170614","firstName":"Neel","lastName":"Sant","kycStatus":"pending","address":{"line1":"H.No. 04\nBen","line2":null,"city":"Uluberia","state":"Tamil Nadu","postalCode":"761977","country":"IN"},"createdAt":"2027-01-01T09:08:09.022Z","updatedAt":"2027-01-01T09:08:09.022Z"},"meta":{"requestId":"e64b29c2-3469-47d1-b382-559b596f4c5b","timestamp":"2027-01-01T09:08:09.494Z","version":"v1"}}
